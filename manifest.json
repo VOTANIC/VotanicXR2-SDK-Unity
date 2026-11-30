@@ -27,6 +27,34 @@
     },
     {
       "type": "ManagedReference",
+      "source_relative_path": "api/Votanic.VXR2.Core.Entity.VXRBaseEntity.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Votanic.VXR2.Core.Entity.VXRBaseEntity.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Votanic.VXR2.Core.Entity.VXRBaseEntity",
+      "Summary": "<p sourcefile=\"api/Votanic.VXR2.Core.Entity.VXRBaseEntity.yml\" sourcestartlinenumber=\"1\">Base class for XR entities that manages tracking, positioning, and rotation within the VotanicXR system.</p>\n<p sourcefile=\"api/Votanic.VXR2.Core.Entity.VXRBaseEntity.yml\" sourcestartlinenumber=\"3\">VXRBaseEntity provides core functionality for entities that can be tracked in XR space, including:</p>\n<ul sourcefile=\"api/Votanic.VXR2.Core.Entity.VXRBaseEntity.yml\" sourcestartlinenumber=\"4\">\n<li sourcefile=\"api/Votanic.VXR2.Core.Entity.VXRBaseEntity.yml\" sourcestartlinenumber=\"4\">Tracking state management (IsTracking, Position, Rotation)</li>\n<li sourcefile=\"api/Votanic.VXR2.Core.Entity.VXRBaseEntity.yml\" sourcestartlinenumber=\"5\">Input binding through action bindings</li>\n<li sourcefile=\"api/Votanic.VXR2.Core.Entity.VXRBaseEntity.yml\" sourcestartlinenumber=\"6\">Lost tracking behavior handling (Stay, Default, CustomLocation)</li>\n<li sourcefile=\"api/Votanic.VXR2.Core.Entity.VXRBaseEntity.yml\" sourcestartlinenumber=\"7\">Entity lifecycle management (Awake, Enable, Disable, Destroy)</li>\n<li sourcefile=\"api/Votanic.VXR2.Core.Entity.VXRBaseEntity.yml\" sourcestartlinenumber=\"8\">Centralized entity registry for bulk updates</li>\n</ul>\n<p sourcefile=\"api/Votanic.VXR2.Core.Entity.VXRBaseEntity.yml\" sourcestartlinenumber=\"10\">Derived classes should override Setup() to customize initialization and the input action event methods\n(IsTrackedInputActionEvent, PositionInputActionEvent, RotationInputActionEvent) to handle specific tracking data.</p>\n<p sourcefile=\"api/Votanic.VXR2.Core.Entity.VXRBaseEntity.yml\" sourcestartlinenumber=\"13\">The entity maintains both raw tracking data and applies transformations based on the current tracking mode\nand lost tracking configuration from entityData.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Votanic.VXR2.Core.Entity.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Votanic.VXR2.Core.Entity.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Votanic.VXR2.Core.Entity",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
       "source_relative_path": "api/Votanic.VXR2.Core.Fader.FadePass.yml",
       "output": {
         ".html": {
@@ -318,6 +346,20 @@
       "IsMRef": true,
       "Title": "Votanic.VXR2.Core.Input.ControlSchemeFormat",
       "Summary": "<p sourcefile=\"api/Votanic.VXR2.Core.Input.ControlSchemeFormat.yml\" sourcestartlinenumber=\"1\">Parses and formats the comma-separated control scheme string stored on bindings and in JSON.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Votanic.VXR2.Core.Input.ControllerAnimator.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Votanic.VXR2.Core.Input.ControllerAnimator.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Votanic.VXR2.Core.Input.ControllerAnimator",
+      "Summary": null
     },
     {
       "type": "ManagedReference",
@@ -2069,11 +2111,11 @@
       "type": "Toc",
       "source_relative_path": "api/toc.yml",
       "output": {
-        ".json": {
-          "relative_path": "api/toc.json"
-        },
         ".html": {
           "relative_path": "api/toc.html"
+        },
+        ".json": {
+          "relative_path": "api/toc.json"
         }
       },
       "version": ""
@@ -2152,11 +2194,11 @@
       "type": "Toc",
       "source_relative_path": "toc.yml",
       "output": {
-        ".json": {
-          "relative_path": "toc.json"
-        },
         ".html": {
           "relative_path": "toc.html"
+        },
+        ".json": {
+          "relative_path": "toc.json"
         }
       },
       "version": ""
@@ -2823,6 +2865,16 @@
     },
     {
       "type": "Resource",
+      "source_relative_path": "tutorials/images/temp/input-manager/inspector-menu.png",
+      "output": {
+        "resource": {
+          "relative_path": "tutorials/images/temp/input-manager/inspector-menu.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
       "source_relative_path": "tutorials/images/temp/project-setting-layers.png",
       "output": {
         "resource": {
@@ -2857,6 +2909,16 @@
       "output": {
         "resource": {
           "relative_path": "tutorials/images/temp/project-setting-section3.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "tutorials/images/temp/rendering/layers.png",
+      "output": {
+        "resource": {
+          "relative_path": "tutorials/images/temp/rendering/layers.png"
         }
       },
       "version": ""
@@ -3043,6 +3105,16 @@
     },
     {
       "type": "Conceptual",
+      "source_relative_path": "tutorials/temp/input-manager.md",
+      "output": {
+        ".html": {
+          "relative_path": "tutorials/temp/input-manager.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
       "source_relative_path": "tutorials/temp/project-setting.md",
       "output": {
         ".html": {
@@ -3052,14 +3124,24 @@
       "version": ""
     },
     {
+      "type": "Conceptual",
+      "source_relative_path": "tutorials/temp/rendering.md",
+      "output": {
+        ".html": {
+          "relative_path": "tutorials/temp/rendering.html"
+        }
+      },
+      "version": ""
+    },
+    {
       "type": "Toc",
       "source_relative_path": "tutorials/toc.yml",
       "output": {
-        ".json": {
-          "relative_path": "tutorials/toc.json"
-        },
         ".html": {
           "relative_path": "tutorials/toc.html"
+        },
+        ".json": {
+          "relative_path": "tutorials/toc.json"
         }
       },
       "version": ""

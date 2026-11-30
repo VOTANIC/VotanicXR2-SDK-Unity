@@ -89,7 +89,7 @@
 
 
   <h1 id="Votanic_VXR2_Core_Player_VXRHandController" data-uid="Votanic.VXR2.Core.Player.VXRHandController" class="text-break">
-Class VXRHandController  <a class="header-action link-secondary" title="View source" href="https://github.com/VOTANIC/VotanicXR2_New/blob/master/src/VXR2/Scripts/Runtime/Core/Interactor/VXRHandController.cs/#L13"><i class="bi bi-code-slash"></i></a>
+Class VXRHandController  <a class="header-action link-secondary" title="View source" href="https://github.com/VOTANIC/VotanicXR2_New/blob/master/src/VXR2/Scripts/Runtime/Core/Interactor/VXRHandController.cs/#L14"><i class="bi bi-code-slash"></i></a>
   </h1>
 
   <div class="facts text-secondary">
@@ -103,7 +103,7 @@ Maybe act as a sample for developer reference.</p>
   <div class="markdown conceptual"></div>
 
   <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public class VXRHandController : VXRInputEntity, IVXRBaseEntity, IVXRBaseInput, IVXRUIInput</code></pre>
+    <pre><code class="lang-csharp hljs">public class VXRHandController : VXRInputEntity</code></pre>
   </div>
 
 
@@ -113,20 +113,12 @@ Maybe act as a sample for developer reference.</p>
     <dt>Inheritance</dt>
     <dd>
       <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
-      <div><a class="xref" href="Votanic.VXR2.Entity.VXRBaseEntity.html">VXRBaseEntity</a></div>
+      <div><a class="xref" href="Votanic.VXR2.Core.Entity.VXRBaseEntity.html">VXRBaseEntity</a></div>
       <div><a class="xref" href="Votanic.VXR2.Core.Player.VXRInputEntity.html">VXRInputEntity</a></div>
       <div><span class="xref">VXRHandController</span></div>
     </dd>
   </dl>
 
-  <dl class="typelist implements">
-    <dt>Implements</dt>
-    <dd>
-      <div><a class="xref" href="Votanic.VXR2.Entity.IVXRBaseEntity.html">IVXRBaseEntity</a></div>
-      <div><a class="xref" href="Votanic.VXR2.Core.Input.IVXRBaseInput.html">IVXRBaseInput</a></div>
-      <div><a class="xref" href="Votanic.VXR2.Core.Input.IVXRUIInput.html">IVXRUIInput</a></div>
-    </dd>
-  </dl>
 
 
   <dl class="typelist inheritedMembers">
@@ -166,43 +158,43 @@ Maybe act as a sample for developer reference.</p>
       <a class="xref" href="Votanic.VXR2.Core.Player.VXRInputEntity.html#Votanic_VXR2_Core_Player_VXRInputEntity_UnbindUIScroll">VXRInputEntity.UnbindUIScroll()</a>
     </div>
     <div>
-      <a class="xref" href="Votanic.VXR2.Entity.VXRBaseEntity.html#Votanic_VXR2_Entity_VXRBaseEntity_Entities">VXRBaseEntity.Entities</a>
+      <a class="xref" href="Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_Entities">VXRBaseEntity.Entities</a>
     </div>
     <div>
-      <a class="xref" href="Votanic.VXR2.Entity.VXRBaseEntity.html#Votanic_VXR2_Entity_VXRBaseEntity_EntityName">VXRBaseEntity.EntityName</a>
+      <a class="xref" href="Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_EntityName">VXRBaseEntity.EntityName</a>
     </div>
     <div>
-      <a class="xref" href="Votanic.VXR2.Entity.VXRBaseEntity.html#Votanic_VXR2_Entity_VXRBaseEntity_TrackedType">VXRBaseEntity.TrackedType</a>
+      <a class="xref" href="Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_TrackedType">VXRBaseEntity.TrackedType</a>
     </div>
     <div>
-      <a class="xref" href="Votanic.VXR2.Entity.VXRBaseEntity.html#Votanic_VXR2_Entity_VXRBaseEntity_EntityType">VXRBaseEntity.EntityType</a>
+      <a class="xref" href="Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_EntityType">VXRBaseEntity.EntityType</a>
     </div>
     <div>
-      <a class="xref" href="Votanic.VXR2.Entity.VXRBaseEntity.html#Votanic_VXR2_Entity_VXRBaseEntity_IsTrackedInput">VXRBaseEntity.IsTrackedInput</a>
+      <a class="xref" href="Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_IsTrackedInput">VXRBaseEntity.IsTrackedInput</a>
     </div>
     <div>
-      <a class="xref" href="Votanic.VXR2.Entity.VXRBaseEntity.html#Votanic_VXR2_Entity_VXRBaseEntity_PositionInput">VXRBaseEntity.PositionInput</a>
+      <a class="xref" href="Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_PositionInput">VXRBaseEntity.PositionInput</a>
     </div>
     <div>
-      <a class="xref" href="Votanic.VXR2.Entity.VXRBaseEntity.html#Votanic_VXR2_Entity_VXRBaseEntity_RotationInput">VXRBaseEntity.RotationInput</a>
+      <a class="xref" href="Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_RotationInput">VXRBaseEntity.RotationInput</a>
     </div>
     <div>
-      <a class="xref" href="Votanic.VXR2.Entity.VXRBaseEntity.html#Votanic_VXR2_Entity_VXRBaseEntity_ProcessInput">VXRBaseEntity.ProcessInput()</a>
+      <a class="xref" href="Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_ProcessInput">VXRBaseEntity.ProcessInput()</a>
     </div>
     <div>
-      <a class="xref" href="Votanic.VXR2.Entity.VXRBaseEntity.html#Votanic_VXR2_Entity_VXRBaseEntity_SetupTrackingBinding">VXRBaseEntity.SetupTrackingBinding()</a>
+      <a class="xref" href="Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_SetupTrackingBinding">VXRBaseEntity.SetupTrackingBinding()</a>
     </div>
     <div>
-      <a class="xref" href="Votanic.VXR2.Entity.VXRBaseEntity.html#Votanic_VXR2_Entity_VXRBaseEntity_GetActionName_System_String_">VXRBaseEntity.GetActionName(string)</a>
+      <a class="xref" href="Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_GetActionName_System_String_">VXRBaseEntity.GetActionName(string)</a>
     </div>
     <div>
-      <a class="xref" href="Votanic.VXR2.Entity.VXRBaseEntity.html#Votanic_VXR2_Entity_VXRBaseEntity_IsTrackedInputActionEvent_System_Boolean_">VXRBaseEntity.IsTrackedInputActionEvent(bool)</a>
+      <a class="xref" href="Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_IsTrackedInputActionEvent_System_Boolean_">VXRBaseEntity.IsTrackedInputActionEvent(bool)</a>
     </div>
     <div>
-      <a class="xref" href="Votanic.VXR2.Entity.VXRBaseEntity.html#Votanic_VXR2_Entity_VXRBaseEntity_PositionInputActionEvent_Vector3_">VXRBaseEntity.PositionInputActionEvent(Vector3)</a>
+      <a class="xref" href="Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_PositionInputActionEvent_Vector3_">VXRBaseEntity.PositionInputActionEvent(Vector3)</a>
     </div>
     <div>
-      <a class="xref" href="Votanic.VXR2.Entity.VXRBaseEntity.html#Votanic_VXR2_Entity_VXRBaseEntity_RotationInputActionEvent_Quaternion_">VXRBaseEntity.RotationInputActionEvent(Quaternion)</a>
+      <a class="xref" href="Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_RotationInputActionEvent_Quaternion_">VXRBaseEntity.RotationInputActionEvent(Quaternion)</a>
     </div>
   </dd></dl>
 
@@ -219,7 +211,7 @@ Maybe act as a sample for developer reference.</p>
 
   <h3 id="Votanic_VXR2_Core_Player_VXRHandController_ControllerHandler" data-uid="Votanic.VXR2.Core.Player.VXRHandController.ControllerHandler">
   ControllerHandler
-  <a class="header-action link-secondary" title="View source" href="https://github.com/VOTANIC/VotanicXR2_New/blob/master/src/VXR2/Scripts/Runtime/Core/Interactor/VXRHandController.cs/#L20"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/VOTANIC/VotanicXR2_New/blob/master/src/VXR2/Scripts/Runtime/Core/Interactor/VXRHandController.cs/#L22"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Handler that manages interactors, input routing, and controller visuals for this hand.</p>
@@ -255,7 +247,7 @@ Maybe act as a sample for developer reference.</p>
 
   <h3 id="Votanic_VXR2_Core_Player_VXRHandController_ActivateInputActionEvent_System_Boolean_" data-uid="Votanic.VXR2.Core.Player.VXRHandController.ActivateInputActionEvent(System.Boolean)">
   ActivateInputActionEvent(bool)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/VOTANIC/VotanicXR2_New/blob/master/src/VXR2/Scripts/Runtime/Core/Interactor/VXRHandController.cs/#L108"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/VOTANIC/VotanicXR2_New/blob/master/src/VXR2/Scripts/Runtime/Core/Interactor/VXRHandController.cs/#L111"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Forwards the Activate input value to active interactors via <a class="xref" href="Votanic.VXR2.Core.Player.VXRHandController.html#Votanic_VXR2_Core_Player_VXRHandController_ControllerHandler">ControllerHandler</a>.</p>
@@ -288,7 +280,7 @@ Maybe act as a sample for developer reference.</p>
 
   <h3 id="Votanic_VXR2_Core_Player_VXRHandController_Awake" data-uid="Votanic.VXR2.Core.Player.VXRHandController.Awake">
   Awake()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/VOTANIC/VotanicXR2_New/blob/master/src/VXR2/Scripts/Runtime/Core/Interactor/VXRHandController.cs/#L33"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/VOTANIC/VotanicXR2_New/blob/master/src/VXR2/Scripts/Runtime/Core/Interactor/VXRHandController.cs/#L35"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -314,7 +306,7 @@ Maybe act as a sample for developer reference.</p>
 
   <h3 id="Votanic_VXR2_Core_Player_VXRHandController_OnDestroy" data-uid="Votanic.VXR2.Core.Player.VXRHandController.OnDestroy">
   OnDestroy()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/VOTANIC/VotanicXR2_New/blob/master/src/VXR2/Scripts/Runtime/Core/Interactor/VXRHandController.cs/#L60"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/VOTANIC/VotanicXR2_New/blob/master/src/VXR2/Scripts/Runtime/Core/Interactor/VXRHandController.cs/#L62"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -340,7 +332,7 @@ Maybe act as a sample for developer reference.</p>
 
   <h3 id="Votanic_VXR2_Core_Player_VXRHandController_OnDisable" data-uid="Votanic.VXR2.Core.Player.VXRHandController.OnDisable">
   OnDisable()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/VOTANIC/VotanicXR2_New/blob/master/src/VXR2/Scripts/Runtime/Core/Interactor/VXRHandController.cs/#L54"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/VOTANIC/VotanicXR2_New/blob/master/src/VXR2/Scripts/Runtime/Core/Interactor/VXRHandController.cs/#L56"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -366,7 +358,7 @@ Maybe act as a sample for developer reference.</p>
 
   <h3 id="Votanic_VXR2_Core_Player_VXRHandController_OnEnable" data-uid="Votanic.VXR2.Core.Player.VXRHandController.OnEnable">
   OnEnable()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/VOTANIC/VotanicXR2_New/blob/master/src/VXR2/Scripts/Runtime/Core/Interactor/VXRHandController.cs/#L48"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/VOTANIC/VotanicXR2_New/blob/master/src/VXR2/Scripts/Runtime/Core/Interactor/VXRHandController.cs/#L50"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -392,7 +384,7 @@ Maybe act as a sample for developer reference.</p>
 
   <h3 id="Votanic_VXR2_Core_Player_VXRHandController_OnUpdate" data-uid="Votanic.VXR2.Core.Player.VXRHandController.OnUpdate">
   OnUpdate()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/VOTANIC/VotanicXR2_New/blob/master/src/VXR2/Scripts/Runtime/Core/Interactor/VXRHandController.cs/#L39"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/VOTANIC/VotanicXR2_New/blob/master/src/VXR2/Scripts/Runtime/Core/Interactor/VXRHandController.cs/#L41"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Custom update method, will be called by the <a class="xref" href="Votanic.VXR2.Core.Input.VXRInputManager.html#Votanic_VXR2_Core_Input_VXRInputManager_OnAfterInputUpdate">OnAfterInputUpdate</a> event of the input manager.</p>
@@ -419,7 +411,7 @@ Maybe act as a sample for developer reference.</p>
 
   <h3 id="Votanic_VXR2_Core_Player_VXRHandController_RegisterHoverEventListener_XRBaseInteractor_System_Action_HoverEnterEventArgs__" data-uid="Votanic.VXR2.Core.Player.VXRHandController.RegisterHoverEventListener(XRBaseInteractor,System.Action{HoverEnterEventArgs})">
   RegisterHoverEventListener(XRBaseInteractor, Action&lt;HoverEnterEventArgs&gt;)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/VOTANIC/VotanicXR2_New/blob/master/src/VXR2/Scripts/Runtime/Core/Interactor/VXRHandController.cs/#L144"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/VOTANIC/VotanicXR2_New/blob/master/src/VXR2/Scripts/Runtime/Core/Interactor/VXRHandController.cs/#L147"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Register a hover event listener to an interactor.
@@ -462,7 +454,7 @@ Be used by teleportation provider by default.</p>
 
   <h3 id="Votanic_VXR2_Core_Player_VXRHandController_SelectInputActionEvent_System_Boolean_" data-uid="Votanic.VXR2.Core.Player.VXRHandController.SelectInputActionEvent(System.Boolean)">
   SelectInputActionEvent(bool)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/VOTANIC/VotanicXR2_New/blob/master/src/VXR2/Scripts/Runtime/Core/Interactor/VXRHandController.cs/#L99"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/VOTANIC/VotanicXR2_New/blob/master/src/VXR2/Scripts/Runtime/Core/Interactor/VXRHandController.cs/#L102"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Forwards the Select input value to active interactors via <a class="xref" href="Votanic.VXR2.Core.Player.VXRHandController.html#Votanic_VXR2_Core_Player_VXRHandController_ControllerHandler">ControllerHandler</a>.</p>
@@ -495,7 +487,7 @@ Be used by teleportation provider by default.</p>
 
   <h3 id="Votanic_VXR2_Core_Player_VXRHandController_Setup" data-uid="Votanic.VXR2.Core.Player.VXRHandController.Setup">
   Setup()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/VOTANIC/VotanicXR2_New/blob/master/src/VXR2/Scripts/Runtime/Core/Interactor/VXRHandController.cs/#L88"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/VOTANIC/VotanicXR2_New/blob/master/src/VXR2/Scripts/Runtime/Core/Interactor/VXRHandController.cs/#L91"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Setup the required binding for input entity.</p>
@@ -520,9 +512,9 @@ Be used by teleportation provider by default.</p>
 
   <a id="Votanic_VXR2_Core_Player_VXRHandController_SetupHandController_" data-uid="Votanic.VXR2.Core.Player.VXRHandController.SetupHandController*"></a>
 
-  <h3 id="Votanic_VXR2_Core_Player_VXRHandController_SetupHandController_InteractorHandedness_Votanic_VXR2_Core_VXRHandControllerSetting_" data-uid="Votanic.VXR2.Core.Player.VXRHandController.SetupHandController(InteractorHandedness,Votanic.VXR2.Core.VXRHandControllerSetting)">
-  SetupHandController(InteractorHandedness, VXRHandControllerSetting)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/VOTANIC/VotanicXR2_New/blob/master/src/VXR2/Scripts/Runtime/Core/Interactor/VXRHandController.cs/#L73"><i class="bi bi-code-slash"></i></a>
+  <h3 id="Votanic_VXR2_Core_Player_VXRHandController_SetupHandController_InteractorHandedness_Votanic_VXR2_Core_VXRHandControllerSetting_System_Boolean_" data-uid="Votanic.VXR2.Core.Player.VXRHandController.SetupHandController(InteractorHandedness,Votanic.VXR2.Core.VXRHandControllerSetting,System.Boolean)">
+  SetupHandController(InteractorHandedness, VXRHandControllerSetting, bool)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/VOTANIC/VotanicXR2_New/blob/master/src/VXR2/Scripts/Runtime/Core/Interactor/VXRHandController.cs/#L76"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Initializes this hand controller with the given handedness and interactor settings.
@@ -531,7 +523,7 @@ Creates the <a class="xref" href="Votanic.VXR2.Core.Player.VXRHandController.htm
   <div class="markdown level1 conceptual"></div>
 
   <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public void SetupHandController(InteractorHandedness handedness, VXRHandControllerSetting setting)</code></pre>
+    <pre><code class="lang-csharp hljs">public void SetupHandController(InteractorHandedness handedness, VXRHandControllerSetting setting, bool enableVisual)</code></pre>
   </div>
 
   <h4 class="section">Parameters</h4>
@@ -541,6 +533,9 @@ Creates the <a class="xref" href="Votanic.VXR2.Core.Player.VXRHandController.htm
 </dd>
     <dt><code>setting</code> <a class="xref" href="Votanic.VXR2.Core.VXRHandControllerSetting.html">VXRHandControllerSetting</a></dt>
     <dd><p>Prefab paths and interactor configuration for this controller.</p>
+</dd>
+    <dt><code>enableVisual</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd><p>Whether to enable the visual, set to true for PC and HMD from platform type in config.</p>
 </dd>
   </dl>
 
@@ -559,7 +554,7 @@ Creates the <a class="xref" href="Votanic.VXR2.Core.Player.VXRHandController.htm
 
   <h3 id="Votanic_VXR2_Core_Player_VXRHandController_UIPressInputActionEvent_System_Boolean_" data-uid="Votanic.VXR2.Core.Player.VXRHandController.UIPressInputActionEvent(System.Boolean)">
   UIPressInputActionEvent(bool)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/VOTANIC/VotanicXR2_New/blob/master/src/VXR2/Scripts/Runtime/Core/Interactor/VXRHandController.cs/#L120"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/VOTANIC/VotanicXR2_New/blob/master/src/VXR2/Scripts/Runtime/Core/Interactor/VXRHandController.cs/#L123"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Forwards the UI press input value to active ray and near-far interactors via <a class="xref" href="Votanic.VXR2.Core.Player.VXRHandController.html#Votanic_VXR2_Core_Player_VXRHandController_ControllerHandler">ControllerHandler</a>.</p>
@@ -592,7 +587,7 @@ Creates the <a class="xref" href="Votanic.VXR2.Core.Player.VXRHandController.htm
 
   <h3 id="Votanic_VXR2_Core_Player_VXRHandController_UIScrollInputActionEvent_Vector2_" data-uid="Votanic.VXR2.Core.Player.VXRHandController.UIScrollInputActionEvent(Vector2)">
   UIScrollInputActionEvent(Vector2)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/VOTANIC/VotanicXR2_New/blob/master/src/VXR2/Scripts/Runtime/Core/Interactor/VXRHandController.cs/#L129"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/VOTANIC/VotanicXR2_New/blob/master/src/VXR2/Scripts/Runtime/Core/Interactor/VXRHandController.cs/#L132"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Forwards the UI scroll input value to active ray and near-far interactors via <a class="xref" href="Votanic.VXR2.Core.Player.VXRHandController.html#Votanic_VXR2_Core_Player_VXRHandController_ControllerHandler">ControllerHandler</a>.</p>

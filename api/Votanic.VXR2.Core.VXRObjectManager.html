@@ -89,7 +89,7 @@
 
 
   <h1 id="Votanic_VXR2_Core_VXRObjectManager" data-uid="Votanic.VXR2.Core.VXRObjectManager" class="text-break">
-Class VXRObjectManager  <a class="header-action link-secondary" title="View source" href="https://github.com/VOTANIC/VotanicXR2_New/blob/master/src/VXR2/Scripts/Runtime/Core/VXRObjectManager.cs/#L20"><i class="bi bi-code-slash"></i></a>
+Class VXRObjectManager  <a class="header-action link-secondary" title="View source" href="https://github.com/VOTANIC/VotanicXR2_New/blob/master/src/VXR2/Scripts/Runtime/Core/VXRObjectManager.cs/#L19"><i class="bi bi-code-slash"></i></a>
   </h1>
 
   <div class="facts text-secondary">
@@ -131,10 +131,10 @@ Class VXRObjectManager  <a class="header-action link-secondary" title="View sour
 
   <h3 id="Votanic_VXR2_Core_VXRObjectManager_VXR_HIDDEN_LAYER" data-uid="Votanic.VXR2.Core.VXRObjectManager.VXR_HIDDEN_LAYER">
   VXR_HIDDEN_LAYER
-  <a class="header-action link-secondary" title="View source" href="https://github.com/VOTANIC/VotanicXR2_New/blob/master/src/VXR2/Scripts/Runtime/Core/VXRObjectManager.cs/#L38"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/VOTANIC/VotanicXR2_New/blob/master/src/VXR2/Scripts/Runtime/Core/VXRObjectManager.cs/#L33"><i class="bi bi-code-slash"></i></a>
   </h3>
 
-  <div class="markdown level1 summary"><p>Layer number of the &quot;VXR_Hidden&quot; layer.</p>
+  <div class="markdown level1 summary"><p>Layer number of the &quot;VXR_Hidden&quot; layer. GameObject in this layer not shown to both eyes.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
 
@@ -162,10 +162,10 @@ Class VXRObjectManager  <a class="header-action link-secondary" title="View sour
 
   <h3 id="Votanic_VXR2_Core_VXRObjectManager_VXR_LEFT_LAYER" data-uid="Votanic.VXR2.Core.VXRObjectManager.VXR_LEFT_LAYER">
   VXR_LEFT_LAYER
-  <a class="header-action link-secondary" title="View source" href="https://github.com/VOTANIC/VotanicXR2_New/blob/master/src/VXR2/Scripts/Runtime/Core/VXRObjectManager.cs/#L30"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/VOTANIC/VotanicXR2_New/blob/master/src/VXR2/Scripts/Runtime/Core/VXRObjectManager.cs/#L25"><i class="bi bi-code-slash"></i></a>
   </h3>
 
-  <div class="markdown level1 summary"><p>Layer number of the &quot;VXR_Left&quot; layer.</p>
+  <div class="markdown level1 summary"><p>Layer number of the &quot;VXR_Left&quot; layer. GameObject in this layer only shown to left eye.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
 
@@ -193,46 +193,15 @@ Class VXRObjectManager  <a class="header-action link-secondary" title="View sour
 
   <h3 id="Votanic_VXR2_Core_VXRObjectManager_VXR_RIGHT_LAYER" data-uid="Votanic.VXR2.Core.VXRObjectManager.VXR_RIGHT_LAYER">
   VXR_RIGHT_LAYER
-  <a class="header-action link-secondary" title="View source" href="https://github.com/VOTANIC/VotanicXR2_New/blob/master/src/VXR2/Scripts/Runtime/Core/VXRObjectManager.cs/#L34"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/VOTANIC/VotanicXR2_New/blob/master/src/VXR2/Scripts/Runtime/Core/VXRObjectManager.cs/#L29"><i class="bi bi-code-slash"></i></a>
   </h3>
 
-  <div class="markdown level1 summary"><p>Layer number of the &quot;VXR_Right&quot; layer.</p>
+  <div class="markdown level1 summary"><p>Layer number of the &quot;VXR_Right&quot; layer. GameObject in this layer only shown to left eye.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
 
   <div class="codewrapper">
     <pre><code class="lang-csharp hljs">public const int VXR_RIGHT_LAYER = 29</code></pre>
-  </div>
-
-
-
-
-  <h4 class="section">Field Value</h4>
-  <dl class="parameters">
-    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
-    <dd></dd>
-  </dl>
-
-
-
-
-
-
-
-
-
-
-  <h3 id="Votanic_VXR2_Core_VXRObjectManager_VXR_USER_LAYER" data-uid="Votanic.VXR2.Core.VXRObjectManager.VXR_USER_LAYER">
-  VXR_USER_LAYER
-  <a class="header-action link-secondary" title="View source" href="https://github.com/VOTANIC/VotanicXR2_New/blob/master/src/VXR2/Scripts/Runtime/Core/VXRObjectManager.cs/#L26"><i class="bi bi-code-slash"></i></a>
-  </h3>
-
-  <div class="markdown level1 summary"><p>Layer number of the &quot;VXR_User&quot; layer.</p>
-</div>
-  <div class="markdown level1 conceptual"></div>
-
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public const int VXR_USER_LAYER = 28</code></pre>
   </div>
 
 
@@ -260,7 +229,7 @@ Class VXRObjectManager  <a class="header-action link-secondary" title="View sour
 
   <h3 id="Votanic_VXR2_Core_VXRObjectManager_Initialized" data-uid="Votanic.VXR2.Core.VXRObjectManager.Initialized">
   Initialized
-  <a class="header-action link-secondary" title="View source" href="https://github.com/VOTANIC/VotanicXR2_New/blob/master/src/VXR2/Scripts/Runtime/Core/VXRObjectManager.cs/#L86"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/VOTANIC/VotanicXR2_New/blob/master/src/VXR2/Scripts/Runtime/Core/VXRObjectManager.cs/#L75"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Initialized state of the VXRObjectManager.</p>
@@ -292,7 +261,7 @@ Class VXRObjectManager  <a class="header-action link-secondary" title="View sour
 
   <h3 id="Votanic_VXR2_Core_VXRObjectManager_Instance" data-uid="Votanic.VXR2.Core.VXRObjectManager.Instance">
   Instance
-  <a class="header-action link-secondary" title="View source" href="https://github.com/VOTANIC/VotanicXR2_New/blob/master/src/VXR2/Scripts/Runtime/Core/VXRObjectManager.cs/#L71"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/VOTANIC/VotanicXR2_New/blob/master/src/VXR2/Scripts/Runtime/Core/VXRObjectManager.cs/#L60"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Singleton instance of the VXRObjectManager.</p>
@@ -328,7 +297,7 @@ Class VXRObjectManager  <a class="header-action link-secondary" title="View sour
 
   <h3 id="Votanic_VXR2_Core_VXRObjectManager_RecallPlayers_Transform_System_Boolean_" data-uid="Votanic.VXR2.Core.VXRObjectManager.RecallPlayers(Transform,System.Boolean)">
   RecallPlayers(Transform, bool)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/VOTANIC/VotanicXR2_New/blob/master/src/VXR2/Scripts/Runtime/Core/VXRObjectManager.cs/#L184"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/VOTANIC/VotanicXR2_New/blob/master/src/VXR2/Scripts/Runtime/Core/VXRObjectManager.cs/#L173"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Recalling all player to the targetTransform.</p>

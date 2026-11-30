@@ -25,6 +25,271 @@ references:
   commentId: F:Votanic.VXR2.Core.CameraMode.Stereo
   fullName: Votanic.VXR2.Core.CameraMode.Stereo
   nameWithType: CameraMode.Stereo
+- uid: Votanic.VXR2.Core.Entity
+  name: Votanic.VXR2.Core.Entity
+  href: api/Votanic.VXR2.Core.Entity.html
+  commentId: N:Votanic.VXR2.Core.Entity
+  fullName: Votanic.VXR2.Core.Entity
+  nameWithType: Votanic.VXR2.Core.Entity
+- uid: Votanic.VXR2.Core.Entity.VXRBaseEntity
+  name: VXRBaseEntity
+  href: api/Votanic.VXR2.Core.Entity.VXRBaseEntity.html
+  commentId: T:Votanic.VXR2.Core.Entity.VXRBaseEntity
+  fullName: Votanic.VXR2.Core.Entity.VXRBaseEntity
+  nameWithType: VXRBaseEntity
+- uid: Votanic.VXR2.Core.Entity.VXRBaseEntity.Awake
+  name: Awake()
+  href: api/Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_Awake
+  commentId: M:Votanic.VXR2.Core.Entity.VXRBaseEntity.Awake
+  fullName: Votanic.VXR2.Core.Entity.VXRBaseEntity.Awake()
+  nameWithType: VXRBaseEntity.Awake()
+- uid: Votanic.VXR2.Core.Entity.VXRBaseEntity.Awake*
+  name: Awake
+  href: api/Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_Awake_
+  commentId: Overload:Votanic.VXR2.Core.Entity.VXRBaseEntity.Awake
+  isSpec: "True"
+  fullName: Votanic.VXR2.Core.Entity.VXRBaseEntity.Awake
+  nameWithType: VXRBaseEntity.Awake
+- uid: Votanic.VXR2.Core.Entity.VXRBaseEntity.Entities
+  name: Entities
+  href: api/Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_Entities
+  commentId: P:Votanic.VXR2.Core.Entity.VXRBaseEntity.Entities
+  fullName: Votanic.VXR2.Core.Entity.VXRBaseEntity.Entities
+  nameWithType: VXRBaseEntity.Entities
+- uid: Votanic.VXR2.Core.Entity.VXRBaseEntity.Entities*
+  name: Entities
+  href: api/Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_Entities_
+  commentId: Overload:Votanic.VXR2.Core.Entity.VXRBaseEntity.Entities
+  isSpec: "True"
+  fullName: Votanic.VXR2.Core.Entity.VXRBaseEntity.Entities
+  nameWithType: VXRBaseEntity.Entities
+- uid: Votanic.VXR2.Core.Entity.VXRBaseEntity.EntityName
+  name: EntityName
+  href: api/Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_EntityName
+  commentId: P:Votanic.VXR2.Core.Entity.VXRBaseEntity.EntityName
+  fullName: Votanic.VXR2.Core.Entity.VXRBaseEntity.EntityName
+  nameWithType: VXRBaseEntity.EntityName
+- uid: Votanic.VXR2.Core.Entity.VXRBaseEntity.EntityName*
+  name: EntityName
+  href: api/Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_EntityName_
+  commentId: Overload:Votanic.VXR2.Core.Entity.VXRBaseEntity.EntityName
+  isSpec: "True"
+  fullName: Votanic.VXR2.Core.Entity.VXRBaseEntity.EntityName
+  nameWithType: VXRBaseEntity.EntityName
+- uid: Votanic.VXR2.Core.Entity.VXRBaseEntity.EntityType
+  name: EntityType
+  href: api/Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_EntityType
+  commentId: P:Votanic.VXR2.Core.Entity.VXRBaseEntity.EntityType
+  fullName: Votanic.VXR2.Core.Entity.VXRBaseEntity.EntityType
+  nameWithType: VXRBaseEntity.EntityType
+- uid: Votanic.VXR2.Core.Entity.VXRBaseEntity.EntityType*
+  name: EntityType
+  href: api/Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_EntityType_
+  commentId: Overload:Votanic.VXR2.Core.Entity.VXRBaseEntity.EntityType
+  isSpec: "True"
+  fullName: Votanic.VXR2.Core.Entity.VXRBaseEntity.EntityType
+  nameWithType: VXRBaseEntity.EntityType
+- uid: Votanic.VXR2.Core.Entity.VXRBaseEntity.GetActionName(System.String)
+  name: GetActionName(string)
+  href: api/Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_GetActionName_System_String_
+  commentId: M:Votanic.VXR2.Core.Entity.VXRBaseEntity.GetActionName(System.String)
+  name.vb: GetActionName(String)
+  fullName: Votanic.VXR2.Core.Entity.VXRBaseEntity.GetActionName(string)
+  fullName.vb: Votanic.VXR2.Core.Entity.VXRBaseEntity.GetActionName(String)
+  nameWithType: VXRBaseEntity.GetActionName(string)
+  nameWithType.vb: VXRBaseEntity.GetActionName(String)
+- uid: Votanic.VXR2.Core.Entity.VXRBaseEntity.GetActionName*
+  name: GetActionName
+  href: api/Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_GetActionName_
+  commentId: Overload:Votanic.VXR2.Core.Entity.VXRBaseEntity.GetActionName
+  isSpec: "True"
+  fullName: Votanic.VXR2.Core.Entity.VXRBaseEntity.GetActionName
+  nameWithType: VXRBaseEntity.GetActionName
+- uid: Votanic.VXR2.Core.Entity.VXRBaseEntity.IsTrackedInput
+  name: IsTrackedInput
+  href: api/Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_IsTrackedInput
+  commentId: P:Votanic.VXR2.Core.Entity.VXRBaseEntity.IsTrackedInput
+  fullName: Votanic.VXR2.Core.Entity.VXRBaseEntity.IsTrackedInput
+  nameWithType: VXRBaseEntity.IsTrackedInput
+- uid: Votanic.VXR2.Core.Entity.VXRBaseEntity.IsTrackedInput*
+  name: IsTrackedInput
+  href: api/Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_IsTrackedInput_
+  commentId: Overload:Votanic.VXR2.Core.Entity.VXRBaseEntity.IsTrackedInput
+  isSpec: "True"
+  fullName: Votanic.VXR2.Core.Entity.VXRBaseEntity.IsTrackedInput
+  nameWithType: VXRBaseEntity.IsTrackedInput
+- uid: Votanic.VXR2.Core.Entity.VXRBaseEntity.IsTrackedInputActionEvent(System.Boolean)
+  name: IsTrackedInputActionEvent(bool)
+  href: api/Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_IsTrackedInputActionEvent_System_Boolean_
+  commentId: M:Votanic.VXR2.Core.Entity.VXRBaseEntity.IsTrackedInputActionEvent(System.Boolean)
+  name.vb: IsTrackedInputActionEvent(Boolean)
+  fullName: Votanic.VXR2.Core.Entity.VXRBaseEntity.IsTrackedInputActionEvent(bool)
+  fullName.vb: Votanic.VXR2.Core.Entity.VXRBaseEntity.IsTrackedInputActionEvent(Boolean)
+  nameWithType: VXRBaseEntity.IsTrackedInputActionEvent(bool)
+  nameWithType.vb: VXRBaseEntity.IsTrackedInputActionEvent(Boolean)
+- uid: Votanic.VXR2.Core.Entity.VXRBaseEntity.IsTrackedInputActionEvent*
+  name: IsTrackedInputActionEvent
+  href: api/Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_IsTrackedInputActionEvent_
+  commentId: Overload:Votanic.VXR2.Core.Entity.VXRBaseEntity.IsTrackedInputActionEvent
+  isSpec: "True"
+  fullName: Votanic.VXR2.Core.Entity.VXRBaseEntity.IsTrackedInputActionEvent
+  nameWithType: VXRBaseEntity.IsTrackedInputActionEvent
+- uid: Votanic.VXR2.Core.Entity.VXRBaseEntity.OnDestroy
+  name: OnDestroy()
+  href: api/Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_OnDestroy
+  commentId: M:Votanic.VXR2.Core.Entity.VXRBaseEntity.OnDestroy
+  fullName: Votanic.VXR2.Core.Entity.VXRBaseEntity.OnDestroy()
+  nameWithType: VXRBaseEntity.OnDestroy()
+- uid: Votanic.VXR2.Core.Entity.VXRBaseEntity.OnDestroy*
+  name: OnDestroy
+  href: api/Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_OnDestroy_
+  commentId: Overload:Votanic.VXR2.Core.Entity.VXRBaseEntity.OnDestroy
+  isSpec: "True"
+  fullName: Votanic.VXR2.Core.Entity.VXRBaseEntity.OnDestroy
+  nameWithType: VXRBaseEntity.OnDestroy
+- uid: Votanic.VXR2.Core.Entity.VXRBaseEntity.OnDisable
+  name: OnDisable()
+  href: api/Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_OnDisable
+  commentId: M:Votanic.VXR2.Core.Entity.VXRBaseEntity.OnDisable
+  fullName: Votanic.VXR2.Core.Entity.VXRBaseEntity.OnDisable()
+  nameWithType: VXRBaseEntity.OnDisable()
+- uid: Votanic.VXR2.Core.Entity.VXRBaseEntity.OnDisable*
+  name: OnDisable
+  href: api/Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_OnDisable_
+  commentId: Overload:Votanic.VXR2.Core.Entity.VXRBaseEntity.OnDisable
+  isSpec: "True"
+  fullName: Votanic.VXR2.Core.Entity.VXRBaseEntity.OnDisable
+  nameWithType: VXRBaseEntity.OnDisable
+- uid: Votanic.VXR2.Core.Entity.VXRBaseEntity.OnEnable
+  name: OnEnable()
+  href: api/Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_OnEnable
+  commentId: M:Votanic.VXR2.Core.Entity.VXRBaseEntity.OnEnable
+  fullName: Votanic.VXR2.Core.Entity.VXRBaseEntity.OnEnable()
+  nameWithType: VXRBaseEntity.OnEnable()
+- uid: Votanic.VXR2.Core.Entity.VXRBaseEntity.OnEnable*
+  name: OnEnable
+  href: api/Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_OnEnable_
+  commentId: Overload:Votanic.VXR2.Core.Entity.VXRBaseEntity.OnEnable
+  isSpec: "True"
+  fullName: Votanic.VXR2.Core.Entity.VXRBaseEntity.OnEnable
+  nameWithType: VXRBaseEntity.OnEnable
+- uid: Votanic.VXR2.Core.Entity.VXRBaseEntity.OnUpdate
+  name: OnUpdate()
+  href: api/Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_OnUpdate
+  commentId: M:Votanic.VXR2.Core.Entity.VXRBaseEntity.OnUpdate
+  fullName: Votanic.VXR2.Core.Entity.VXRBaseEntity.OnUpdate()
+  nameWithType: VXRBaseEntity.OnUpdate()
+- uid: Votanic.VXR2.Core.Entity.VXRBaseEntity.OnUpdate*
+  name: OnUpdate
+  href: api/Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_OnUpdate_
+  commentId: Overload:Votanic.VXR2.Core.Entity.VXRBaseEntity.OnUpdate
+  isSpec: "True"
+  fullName: Votanic.VXR2.Core.Entity.VXRBaseEntity.OnUpdate
+  nameWithType: VXRBaseEntity.OnUpdate
+- uid: Votanic.VXR2.Core.Entity.VXRBaseEntity.PositionInput
+  name: PositionInput
+  href: api/Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_PositionInput
+  commentId: P:Votanic.VXR2.Core.Entity.VXRBaseEntity.PositionInput
+  fullName: Votanic.VXR2.Core.Entity.VXRBaseEntity.PositionInput
+  nameWithType: VXRBaseEntity.PositionInput
+- uid: Votanic.VXR2.Core.Entity.VXRBaseEntity.PositionInput*
+  name: PositionInput
+  href: api/Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_PositionInput_
+  commentId: Overload:Votanic.VXR2.Core.Entity.VXRBaseEntity.PositionInput
+  isSpec: "True"
+  fullName: Votanic.VXR2.Core.Entity.VXRBaseEntity.PositionInput
+  nameWithType: VXRBaseEntity.PositionInput
+- uid: Votanic.VXR2.Core.Entity.VXRBaseEntity.PositionInputActionEvent(Vector3)
+  name: PositionInputActionEvent(Vector3)
+  href: api/Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_PositionInputActionEvent_Vector3_
+  commentId: M:Votanic.VXR2.Core.Entity.VXRBaseEntity.PositionInputActionEvent(Vector3)
+  fullName: Votanic.VXR2.Core.Entity.VXRBaseEntity.PositionInputActionEvent(Vector3)
+  nameWithType: VXRBaseEntity.PositionInputActionEvent(Vector3)
+- uid: Votanic.VXR2.Core.Entity.VXRBaseEntity.PositionInputActionEvent*
+  name: PositionInputActionEvent
+  href: api/Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_PositionInputActionEvent_
+  commentId: Overload:Votanic.VXR2.Core.Entity.VXRBaseEntity.PositionInputActionEvent
+  isSpec: "True"
+  fullName: Votanic.VXR2.Core.Entity.VXRBaseEntity.PositionInputActionEvent
+  nameWithType: VXRBaseEntity.PositionInputActionEvent
+- uid: Votanic.VXR2.Core.Entity.VXRBaseEntity.ProcessInput
+  name: ProcessInput()
+  href: api/Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_ProcessInput
+  commentId: M:Votanic.VXR2.Core.Entity.VXRBaseEntity.ProcessInput
+  fullName: Votanic.VXR2.Core.Entity.VXRBaseEntity.ProcessInput()
+  nameWithType: VXRBaseEntity.ProcessInput()
+- uid: Votanic.VXR2.Core.Entity.VXRBaseEntity.ProcessInput*
+  name: ProcessInput
+  href: api/Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_ProcessInput_
+  commentId: Overload:Votanic.VXR2.Core.Entity.VXRBaseEntity.ProcessInput
+  isSpec: "True"
+  fullName: Votanic.VXR2.Core.Entity.VXRBaseEntity.ProcessInput
+  nameWithType: VXRBaseEntity.ProcessInput
+- uid: Votanic.VXR2.Core.Entity.VXRBaseEntity.RotationInput
+  name: RotationInput
+  href: api/Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_RotationInput
+  commentId: P:Votanic.VXR2.Core.Entity.VXRBaseEntity.RotationInput
+  fullName: Votanic.VXR2.Core.Entity.VXRBaseEntity.RotationInput
+  nameWithType: VXRBaseEntity.RotationInput
+- uid: Votanic.VXR2.Core.Entity.VXRBaseEntity.RotationInput*
+  name: RotationInput
+  href: api/Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_RotationInput_
+  commentId: Overload:Votanic.VXR2.Core.Entity.VXRBaseEntity.RotationInput
+  isSpec: "True"
+  fullName: Votanic.VXR2.Core.Entity.VXRBaseEntity.RotationInput
+  nameWithType: VXRBaseEntity.RotationInput
+- uid: Votanic.VXR2.Core.Entity.VXRBaseEntity.RotationInputActionEvent(Quaternion)
+  name: RotationInputActionEvent(Quaternion)
+  href: api/Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_RotationInputActionEvent_Quaternion_
+  commentId: M:Votanic.VXR2.Core.Entity.VXRBaseEntity.RotationInputActionEvent(Quaternion)
+  fullName: Votanic.VXR2.Core.Entity.VXRBaseEntity.RotationInputActionEvent(Quaternion)
+  nameWithType: VXRBaseEntity.RotationInputActionEvent(Quaternion)
+- uid: Votanic.VXR2.Core.Entity.VXRBaseEntity.RotationInputActionEvent*
+  name: RotationInputActionEvent
+  href: api/Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_RotationInputActionEvent_
+  commentId: Overload:Votanic.VXR2.Core.Entity.VXRBaseEntity.RotationInputActionEvent
+  isSpec: "True"
+  fullName: Votanic.VXR2.Core.Entity.VXRBaseEntity.RotationInputActionEvent
+  nameWithType: VXRBaseEntity.RotationInputActionEvent
+- uid: Votanic.VXR2.Core.Entity.VXRBaseEntity.Setup
+  name: Setup()
+  href: api/Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_Setup
+  commentId: M:Votanic.VXR2.Core.Entity.VXRBaseEntity.Setup
+  fullName: Votanic.VXR2.Core.Entity.VXRBaseEntity.Setup()
+  nameWithType: VXRBaseEntity.Setup()
+- uid: Votanic.VXR2.Core.Entity.VXRBaseEntity.Setup*
+  name: Setup
+  href: api/Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_Setup_
+  commentId: Overload:Votanic.VXR2.Core.Entity.VXRBaseEntity.Setup
+  isSpec: "True"
+  fullName: Votanic.VXR2.Core.Entity.VXRBaseEntity.Setup
+  nameWithType: VXRBaseEntity.Setup
+- uid: Votanic.VXR2.Core.Entity.VXRBaseEntity.SetupTrackingBinding
+  name: SetupTrackingBinding()
+  href: api/Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_SetupTrackingBinding
+  commentId: M:Votanic.VXR2.Core.Entity.VXRBaseEntity.SetupTrackingBinding
+  fullName: Votanic.VXR2.Core.Entity.VXRBaseEntity.SetupTrackingBinding()
+  nameWithType: VXRBaseEntity.SetupTrackingBinding()
+- uid: Votanic.VXR2.Core.Entity.VXRBaseEntity.SetupTrackingBinding*
+  name: SetupTrackingBinding
+  href: api/Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_SetupTrackingBinding_
+  commentId: Overload:Votanic.VXR2.Core.Entity.VXRBaseEntity.SetupTrackingBinding
+  isSpec: "True"
+  fullName: Votanic.VXR2.Core.Entity.VXRBaseEntity.SetupTrackingBinding
+  nameWithType: VXRBaseEntity.SetupTrackingBinding
+- uid: Votanic.VXR2.Core.Entity.VXRBaseEntity.TrackedType
+  name: TrackedType
+  href: api/Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_TrackedType
+  commentId: P:Votanic.VXR2.Core.Entity.VXRBaseEntity.TrackedType
+  fullName: Votanic.VXR2.Core.Entity.VXRBaseEntity.TrackedType
+  nameWithType: VXRBaseEntity.TrackedType
+- uid: Votanic.VXR2.Core.Entity.VXRBaseEntity.TrackedType*
+  name: TrackedType
+  href: api/Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_TrackedType_
+  commentId: Overload:Votanic.VXR2.Core.Entity.VXRBaseEntity.TrackedType
+  isSpec: "True"
+  fullName: Votanic.VXR2.Core.Entity.VXRBaseEntity.TrackedType
+  nameWithType: VXRBaseEntity.TrackedType
 - uid: Votanic.VXR2.Core.Fader
   name: Votanic.VXR2.Core.Fader
   href: api/Votanic.VXR2.Core.Fader.html
@@ -1511,6 +1776,25 @@ references:
   isSpec: "True"
   fullName: Votanic.VXR2.Core.Input.ControlSchemeFormat.Parse
   nameWithType: ControlSchemeFormat.Parse
+- uid: Votanic.VXR2.Core.Input.ControllerAnimator
+  name: ControllerAnimator
+  href: api/Votanic.VXR2.Core.Input.ControllerAnimator.html
+  commentId: T:Votanic.VXR2.Core.Input.ControllerAnimator
+  fullName: Votanic.VXR2.Core.Input.ControllerAnimator
+  nameWithType: ControllerAnimator
+- uid: Votanic.VXR2.Core.Input.ControllerAnimator.Setup
+  name: Setup()
+  href: api/Votanic.VXR2.Core.Input.ControllerAnimator.html#Votanic_VXR2_Core_Input_ControllerAnimator_Setup
+  commentId: M:Votanic.VXR2.Core.Input.ControllerAnimator.Setup
+  fullName: Votanic.VXR2.Core.Input.ControllerAnimator.Setup()
+  nameWithType: ControllerAnimator.Setup()
+- uid: Votanic.VXR2.Core.Input.ControllerAnimator.Setup*
+  name: Setup
+  href: api/Votanic.VXR2.Core.Input.ControllerAnimator.html#Votanic_VXR2_Core_Input_ControllerAnimator_Setup_
+  commentId: Overload:Votanic.VXR2.Core.Input.ControllerAnimator.Setup
+  isSpec: "True"
+  fullName: Votanic.VXR2.Core.Input.ControllerAnimator.Setup
+  nameWithType: ControllerAnimator.Setup
 - uid: Votanic.VXR2.Core.Input.DeviceModules
   name: Votanic.VXR2.Core.Input.DeviceModules
   href: api/Votanic.VXR2.Core.Input.DeviceModules.html
@@ -9434,12 +9718,15 @@ references:
   isSpec: "True"
   fullName: Votanic.VXR2.Core.Player.VXRHandController.Setup
   nameWithType: VXRHandController.Setup
-- uid: Votanic.VXR2.Core.Player.VXRHandController.SetupHandController(InteractorHandedness,Votanic.VXR2.Core.VXRHandControllerSetting)
-  name: SetupHandController(InteractorHandedness, VXRHandControllerSetting)
-  href: api/Votanic.VXR2.Core.Player.VXRHandController.html#Votanic_VXR2_Core_Player_VXRHandController_SetupHandController_InteractorHandedness_Votanic_VXR2_Core_VXRHandControllerSetting_
-  commentId: M:Votanic.VXR2.Core.Player.VXRHandController.SetupHandController(InteractorHandedness,Votanic.VXR2.Core.VXRHandControllerSetting)
-  fullName: Votanic.VXR2.Core.Player.VXRHandController.SetupHandController(InteractorHandedness, Votanic.VXR2.Core.VXRHandControllerSetting)
-  nameWithType: VXRHandController.SetupHandController(InteractorHandedness, VXRHandControllerSetting)
+- uid: Votanic.VXR2.Core.Player.VXRHandController.SetupHandController(InteractorHandedness,Votanic.VXR2.Core.VXRHandControllerSetting,System.Boolean)
+  name: SetupHandController(InteractorHandedness, VXRHandControllerSetting, bool)
+  href: api/Votanic.VXR2.Core.Player.VXRHandController.html#Votanic_VXR2_Core_Player_VXRHandController_SetupHandController_InteractorHandedness_Votanic_VXR2_Core_VXRHandControllerSetting_System_Boolean_
+  commentId: M:Votanic.VXR2.Core.Player.VXRHandController.SetupHandController(InteractorHandedness,Votanic.VXR2.Core.VXRHandControllerSetting,System.Boolean)
+  name.vb: SetupHandController(InteractorHandedness, VXRHandControllerSetting, Boolean)
+  fullName: Votanic.VXR2.Core.Player.VXRHandController.SetupHandController(InteractorHandedness, Votanic.VXR2.Core.VXRHandControllerSetting, bool)
+  fullName.vb: Votanic.VXR2.Core.Player.VXRHandController.SetupHandController(InteractorHandedness, Votanic.VXR2.Core.VXRHandControllerSetting, Boolean)
+  nameWithType: VXRHandController.SetupHandController(InteractorHandedness, VXRHandControllerSetting, bool)
+  nameWithType.vb: VXRHandController.SetupHandController(InteractorHandedness, VXRHandControllerSetting, Boolean)
 - uid: Votanic.VXR2.Core.Player.VXRHandController.SetupHandController*
   name: SetupHandController
   href: api/Votanic.VXR2.Core.Player.VXRHandController.html#Votanic_VXR2_Core_Player_VXRHandController_SetupHandController_
@@ -9482,15 +9769,15 @@ references:
   commentId: T:Votanic.VXR2.Core.Player.VXRHandControllerHandler
   fullName: Votanic.VXR2.Core.Player.VXRHandControllerHandler
   nameWithType: VXRHandControllerHandler
-- uid: Votanic.VXR2.Core.Player.VXRHandControllerHandler.#ctor(GameObject,InteractorHandedness,Votanic.VXR2.Core.VXRHandControllerSetting)
-  name: VXRHandControllerHandler(GameObject, InteractorHandedness, VXRHandControllerSetting)
-  href: api/Votanic.VXR2.Core.Player.VXRHandControllerHandler.html#Votanic_VXR2_Core_Player_VXRHandControllerHandler__ctor_GameObject_InteractorHandedness_Votanic_VXR2_Core_VXRHandControllerSetting_
-  commentId: M:Votanic.VXR2.Core.Player.VXRHandControllerHandler.#ctor(GameObject,InteractorHandedness,Votanic.VXR2.Core.VXRHandControllerSetting)
-  name.vb: New(GameObject, InteractorHandedness, VXRHandControllerSetting)
-  fullName: Votanic.VXR2.Core.Player.VXRHandControllerHandler.VXRHandControllerHandler(GameObject, InteractorHandedness, Votanic.VXR2.Core.VXRHandControllerSetting)
-  fullName.vb: Votanic.VXR2.Core.Player.VXRHandControllerHandler.New(GameObject, InteractorHandedness, Votanic.VXR2.Core.VXRHandControllerSetting)
-  nameWithType: VXRHandControllerHandler.VXRHandControllerHandler(GameObject, InteractorHandedness, VXRHandControllerSetting)
-  nameWithType.vb: VXRHandControllerHandler.New(GameObject, InteractorHandedness, VXRHandControllerSetting)
+- uid: Votanic.VXR2.Core.Player.VXRHandControllerHandler.#ctor(GameObject,InteractorHandedness,Votanic.VXR2.Core.VXRHandControllerSetting,System.Boolean)
+  name: VXRHandControllerHandler(GameObject, InteractorHandedness, VXRHandControllerSetting, bool)
+  href: api/Votanic.VXR2.Core.Player.VXRHandControllerHandler.html#Votanic_VXR2_Core_Player_VXRHandControllerHandler__ctor_GameObject_InteractorHandedness_Votanic_VXR2_Core_VXRHandControllerSetting_System_Boolean_
+  commentId: M:Votanic.VXR2.Core.Player.VXRHandControllerHandler.#ctor(GameObject,InteractorHandedness,Votanic.VXR2.Core.VXRHandControllerSetting,System.Boolean)
+  name.vb: New(GameObject, InteractorHandedness, VXRHandControllerSetting, Boolean)
+  fullName: Votanic.VXR2.Core.Player.VXRHandControllerHandler.VXRHandControllerHandler(GameObject, InteractorHandedness, Votanic.VXR2.Core.VXRHandControllerSetting, bool)
+  fullName.vb: Votanic.VXR2.Core.Player.VXRHandControllerHandler.New(GameObject, InteractorHandedness, Votanic.VXR2.Core.VXRHandControllerSetting, Boolean)
+  nameWithType: VXRHandControllerHandler.VXRHandControllerHandler(GameObject, InteractorHandedness, VXRHandControllerSetting, bool)
+  nameWithType.vb: VXRHandControllerHandler.New(GameObject, InteractorHandedness, VXRHandControllerSetting, Boolean)
 - uid: Votanic.VXR2.Core.Player.VXRHandControllerHandler.#ctor*
   name: VXRHandControllerHandler
   href: api/Votanic.VXR2.Core.Player.VXRHandControllerHandler.html#Votanic_VXR2_Core_Player_VXRHandControllerHandler__ctor_
@@ -10410,12 +10697,6 @@ references:
   commentId: F:Votanic.VXR2.Core.VXRObjectManager.VXR_RIGHT_LAYER
   fullName: Votanic.VXR2.Core.VXRObjectManager.VXR_RIGHT_LAYER
   nameWithType: VXRObjectManager.VXR_RIGHT_LAYER
-- uid: Votanic.VXR2.Core.VXRObjectManager.VXR_USER_LAYER
-  name: VXR_USER_LAYER
-  href: api/Votanic.VXR2.Core.VXRObjectManager.html#Votanic_VXR2_Core_VXRObjectManager_VXR_USER_LAYER
-  commentId: F:Votanic.VXR2.Core.VXRObjectManager.VXR_USER_LAYER
-  fullName: Votanic.VXR2.Core.VXRObjectManager.VXR_USER_LAYER
-  nameWithType: VXRObjectManager.VXR_USER_LAYER
 - uid: Votanic.VXR2.Core.VXRSDKManager
   name: VXRSDKManager
   href: api/Votanic.VXR2.Core.VXRSDKManager.html
@@ -11057,6 +11338,9 @@ references:
 - uid: input-action-map-editor
   name: Input Action Map Editor
   href: tutorials/input-system/input-action-map-editor.html
+- uid: input-manager
+  name: Input Manager
+  href: tutorials/temp/input-manager.html
 - uid: input-system-overview
   name: VotanicXR2 Input System Overview
   href: tutorials/input-system/input-system-overview.html
@@ -11081,6 +11365,9 @@ references:
 - uid: project-setting
   name: Project Setting
   href: tutorials/temp/project-setting.html
+- uid: rendering
+  name: Rendering
+  href: tutorials/temp/rendering.html
 - uid: sample-scenes
   name: Sample Scenes
   href: tutorials/samples/sample-scenes.html
