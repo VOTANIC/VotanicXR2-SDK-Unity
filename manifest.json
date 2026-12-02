@@ -2945,6 +2945,16 @@
     },
     {
       "type": "Conceptual",
+      "source_relative_path": "tutorials/input-system/input-manager.md",
+      "output": {
+        ".html": {
+          "relative_path": "tutorials/input-system/input-manager.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
       "source_relative_path": "tutorials/input-system/input-system-overview.md",
       "output": {
         ".html": {
@@ -2989,6 +2999,16 @@
       "output": {
         ".html": {
           "relative_path": "tutorials/interaction/default-interactors.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "tutorials/interaction/implement-custom-interactors.md",
+      "output": {
+        ".html": {
+          "relative_path": "tutorials/interaction/implement-custom-interactors.html"
         }
       },
       "version": ""
@@ -3065,6 +3085,16 @@
     },
     {
       "type": "Conceptual",
+      "source_relative_path": "tutorials/project-setting/project-setting-overview.md",
+      "output": {
+        ".html": {
+          "relative_path": "tutorials/project-setting/project-setting-overview.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
       "source_relative_path": "tutorials/project-setup/getting-started.md",
       "output": {
         ".html": {
@@ -3099,36 +3129,6 @@
       "output": {
         ".html": {
           "relative_path": "tutorials/samples/sample-scenes.html"
-        }
-      },
-      "version": ""
-    },
-    {
-      "type": "Conceptual",
-      "source_relative_path": "tutorials/temp/input-manager.md",
-      "output": {
-        ".html": {
-          "relative_path": "tutorials/temp/input-manager.html"
-        }
-      },
-      "version": ""
-    },
-    {
-      "type": "Conceptual",
-      "source_relative_path": "tutorials/temp/project-setting.md",
-      "output": {
-        ".html": {
-          "relative_path": "tutorials/temp/project-setting.html"
-        }
-      },
-      "version": ""
-    },
-    {
-      "type": "Conceptual",
-      "source_relative_path": "tutorials/temp/rendering.md",
-      "output": {
-        ".html": {
-          "relative_path": "tutorials/temp/rendering.html"
         }
       },
       "version": ""

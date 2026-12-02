@@ -106,30 +106,12 @@
 </ol>
 <p><img src="../images/project-setup/getting-started/select-urp3d.png" alt=""></p>
 <hr>
-<!-- ## Install necessary dependencies
-
-VotanicXR2 requires specific Unity framework packages to function. These must be installed via the Unity Package Manager before or immediately after importing the SDK.
-
-1. In the Unity Editor, navigate to `Window > Package Manager`.
-
-![](../images/project-setup/getting-started/unity-package-manager.png)
-
-2. In the Package Manager window, change the registry to **Unity Registry** (via the dropdown in the top-left) and install the following:
-- **XR Hands:** `1.7.3` or newer
-- **XR Interaction Toolkit:** `3.2.2` or newer
-
-![](../images/project-setup/getting-started/unity-install-packages.png)
-
---- -->
 <h2 id="import-sdk-unitypackage">Import SDK unitypackage</h2>
 <p>When you import the VotanicXR2 SDK, the following packages are also installed automatically as dependecies:</p>
 <ul>
 <li><strong>XR Hands:</strong> <code>1.7.3</code> or newer</li>
 <li><strong>XR Interaction Toolkit:</strong> <code>3.2.2</code> or newer</li>
 </ul>
-<!-- Choose one of the following ways to import the VotanicXR2 SDK package into your project:
-
-### Import with git URL -->
 <p>To import the VotanicXR2 SDK package into your project:</p>
 <ol>
 <li><p>Select <code>Window &gt; Package Manager</code>.</p>
@@ -141,29 +123,6 @@ VotanicXR2 requires specific Unity framework packages to function. These must be
 <ol start="3">
 <li>Copy and paste the SDK git url (<a href="https://github.com/VOTANIC/VotanicXR2-SDK-Unity.git?path=/Unity6">https://github.com/VOTANIC/VotanicXR2-SDK-Unity.git?path=/Unity6</a>) into the text box then click <code>Install</code>. Unity will automatically fetch and install the SDK for the project.</li>
 </ol>
-<!-- ### Import with VotanicXR Suite
-
-The VotanicXR2 SDK is distributed as a `.unitypackage` and is available through the **VotanicXR Suite**.
-
-1. Open the **VotanicXR Suite** and select **Unity SDK**. This will open the folder containing the available SDK variations.
-
-![Votanic Suite Import SDK](../images/project-setup/getting-started/votanic-suite-import-sdk.png)
-
-2. VotanicXR2 provides specific packages optimized for different Unity versions. Please select the package that matches your project setup from the table below:
-
-| Unity Version | SDK Package Name |
-| :--- | :--- |
-| **6000.0.82f1 LTS** | `VXR2_XXXX.unitypackage` |
-
-3. With your Unity project open, navigate to the top menu: `Assets > Import Package > Custom Package...`.
-
-![](../images/project-setup/getting-started/unity-import-custom-package.png)
-
-4. Browse to the folder located in **Step 1** and select your chosen `.unitypackage`.
-
-5. An **Import Unity Package** window will appear. Ensure all items are checked and click **Import**.
-
-![](../images/project-setup/getting-started/unity-import-package-dialog.png) -->
 <hr>
 <h2 id="set-up-the-unity-scene">Set up the Unity scene</h2>
 <p>At a minimum, a scene needs the following to work with VXR2 SDK:</p>
@@ -193,9 +152,8 @@ The VotanicXR2 SDK is distributed as a `.unitypackage` and is available through 
 <p><img src="../images/project-setup/getting-started/unity-vxr2-spawn-things-result.png" alt=""></p>
 <hr>
 <h2 id="configure-project-settings">Configure project settings</h2>
-<!-- ### Apply project settings -->
 <ol>
-<li>Navigate to the top menu and select <code>Edit &gt; Project Settings...</code>.</li>
+<li>Navigate to the top menu and select <code>Edit &gt; Project Settings</code>.</li>
 </ol>
 <p><img src="../images/project-setup/getting-started/unity-project-settings.png" alt=""></p>
 <ol start="2">
@@ -212,35 +170,27 @@ The VotanicXR2 SDK is distributed as a `.unitypackage` and is available through 
 <li><strong>Generate Default Action Map</strong></li>
 </ul>
 <p><img src="../images/project-setup/getting-started/unity-vxr2-project-setting-buttons.png" alt=""></p>
-<ol start="4">
-<li>Navigate to <code>XR Plug-in Management</code>.</li>
+<div class="NOTE">
+<h5>Note</h5>
+<p>To change the path of action map and config file in your project, see <a href="../project-setting/project-setting-overview.html">Project Setting</a>.</p>
+</div>
+<h2 id="set-up-xr-plugin">Set up XR plugin</h2>
+<ol>
+<li>Navigate to the top menu and select <code>Edit &gt; Project Settings</code>. Go to <code>XR Plug-in Management</code>.</li>
 </ol>
 <p><img src="../images/project-setup/getting-started/unity-xr-plugin-management.png" alt=""></p>
-<ol start="5">
+<ol start="2">
 <li>Tick <code>OpenXR</code> checkbox.</li>
 </ol>
 <p><img src="../images/project-setup/getting-started/unity-tick-openxr-setting.png" alt=""></p>
-<ol start="6">
+<ol start="3">
 <li>Navigate to <code>XR Plug-in Management &gt; OpenXR</code>.</li>
 </ol>
 <p><img src="../images/project-setup/getting-started/unity-open-xr.png" alt=""></p>
-<ol start="7">
+<ol start="4">
 <li>Set Render Mode to <strong>Multi-pass</strong> and enable the interaction profiles that you use for testing under Enabled Interaction Profiles.</li>
 </ol>
 <p><img src="../images/project-setup/getting-started/unity-open-xr-settings.png" alt=""></p>
-<div class="NOTE">
-<h5>Note</h5>
-<p>To change the path of action map and config file in your project, see <a href="../temp/project-setting.html">Project Setting</a>.</p>
-</div>
-<!-- ### Enable unsafe code
-
-1. In the search bar at the top-right of the Project Settings window, type **"unsafe"**. This will instantly filter the relevant section under the **Player** category.
-
-2. Locate the **Allow 'unsafe' Code** checkbox and ensure it is checked for your active build target.
-
-![](../images/project-setup/getting-started/unity-unsafe-code.png)
-
---- -->
 <hr>
 <h2 id="set-up-project-config-and-action-map">Set up project config and action map</h2>
 <ol>

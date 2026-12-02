@@ -6597,12 +6597,6 @@ references:
   commentId: F:Votanic.VXR2.Core.Input.VXRActionBinding.SNAPTURN
   fullName: Votanic.VXR2.Core.Input.VXRActionBinding.SNAPTURN
   nameWithType: VXRActionBinding.SNAPTURN
-- uid: Votanic.VXR2.Core.Input.VXRActionBinding.TELEPORT
-  name: TELEPORT
-  href: api/Votanic.VXR2.Core.Input.VXRActionBinding.html#Votanic_VXR2_Core_Input_VXRActionBinding_TELEPORT
-  commentId: F:Votanic.VXR2.Core.Input.VXRActionBinding.TELEPORT
-  fullName: Votanic.VXR2.Core.Input.VXRActionBinding.TELEPORT
-  nameWithType: VXRActionBinding.TELEPORT
 - uid: Votanic.VXR2.Core.Input.VXRActionBinding.TURN
   name: TURN
   href: api/Votanic.VXR2.Core.Input.VXRActionBinding.html#Votanic_VXR2_Core_Input_VXRActionBinding_TURN
@@ -11335,12 +11329,15 @@ references:
 - uid: getting_started
   name: Getting Started
   href: tutorials/project-setup/getting-started.html
+- uid: implement-custom-interactors
+  name: Implement custom interactors
+  href: tutorials/interaction/implement-custom-interactors.html
 - uid: input-action-map-editor
   name: Input Action Map Editor
   href: tutorials/input-system/input-action-map-editor.html
 - uid: input-manager
   name: Input Manager
-  href: tutorials/temp/input-manager.html
+  href: tutorials/input-system/input-manager.html
 - uid: input-system-overview
   name: VotanicXR2 Input System Overview
   href: tutorials/input-system/input-system-overview.html
@@ -11364,10 +11361,7 @@ references:
   href: tutorials/project-setup/overview.html
 - uid: project-setting
   name: Project Setting
-  href: tutorials/temp/project-setting.html
-- uid: rendering
-  name: Rendering
-  href: tutorials/temp/rendering.html
+  href: tutorials/project-setting/project-setting-overview.html
 - uid: sample-scenes
   name: Sample Scenes
   href: tutorials/samples/sample-scenes.html

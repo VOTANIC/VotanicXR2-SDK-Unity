@@ -2,9 +2,9 @@
 <html>
   <head>
     <meta charset="utf-8">
-      <title>Rendering | VotanicXR2 Documentation </title>
+      <title>Implement custom interactors | VotanicXR2 Documentation </title>
       <meta name="viewport" content="width=device-width, initial-scale=1.0">
-      <meta name="title" content="Rendering | VotanicXR2 Documentation ">
+      <meta name="title" content="Implement custom interactors | VotanicXR2 Documentation ">
       
       
       <link rel="icon" href="../../favicon.ico">
@@ -16,7 +16,7 @@
       <meta name="docfx:rel" content="../../">
       
       
-      <meta name="docfx:docurl" content="https://github.com/VOTANIC/VotanicXR2_Tutorial_Documentation_Source/blob/main/tutorials/temp/rendering.md/#L1">
+      <meta name="docfx:docurl" content="https://github.com/VOTANIC/VotanicXR2_Tutorial_Documentation_Source/blob/main/tutorials/interaction/implement-custom-interactors.md/#L1">
       <meta name="loc:inThisArticle" content="In this article">
       <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
       <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
@@ -84,42 +84,64 @@
           <nav id="breadcrumb"></nav>
         </div>
 
-        <article data-uid="rendering">
+        <article data-uid="implement-custom-interactors">
+<h1 id="implement-custom-interactors">Implement custom interactors</h1>
 
+<p>This section explains how to implement custom interactor behavior.</p>
+<hr>
+<h2 id="code-example-press-button-to-trigger-select-input-of-an-interactor">Code example: Press button to trigger select input of an interactor</h2>
+<p>This example demonstrates how to implement triggering select input of an interactor when you press a button.</p>
+<pre><code class="lang-csharp">using System.Collections;
+using System.Reflection;
+using UnityEngine;
+using UnityEngine.XR.Interaction.Toolkit.Inputs.Readers;
+using UnityEngine.XR.Interaction.Toolkit.Interactors;
+using Votanic.VXR2.Core.Input;
+using Votanic.VXR2.Core;
 
-<div class="WARNING">
-<h5>Warning</h5>
-<p>TODO:</p>
-<ul>
-<li>Decide where to put this page</li>
-<li>Finalize the content of this page</li>
-</ul>
-</div>
-<h1 id="rendering">Rendering</h1>
-<p>The SDK uses three layers in your Unity project</p>
-<p><img src="../images/temp/rendering/layers.png" alt=""></p>
-<table>
-<thead>
-<tr>
-<th style="text-align: left;">Layer name</th>
-<th style="text-align: left;">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: left;"><code>VXR_Left</code></td>
-<td style="text-align: left;">Only render to left eye</td>
-</tr>
-<tr>
-<td style="text-align: left;"><code>VXR_Right</code></td>
-<td style="text-align: left;">Only render to right eye</td>
-</tr>
-<tr>
-<td style="text-align: left;"><code>VXR_Hidden</code></td>
-<td style="text-align: left;">Hidden from both eye</td>
-</tr>
-</tbody>
-</table>
+namespace Votanic.VXR2.Sample
+{
+    [RequireComponent(typeof(XRRayInteractor))]
+    public class SampleInteractor : MonoBehaviour
+    {
+        private readonly string triggerActionName = &quot;CustomTrigger&quot;;
+
+        private XRRayInteractor _interactor;
+        private VXRActionBinding&lt;bool&gt; _buttonInput;
+
+        private void Awake()
+        {
+            _interactor = GetComponent&lt;XRRayInteractor&gt;();
+            _interactor.selectInput.inputSourceMode = XRInputButtonReader.InputSourceMode.ManualValue; // Set input source mode to manual value
+        }
+
+        IEnumerator Start()
+        {
+            yield return new WaitUntil(() =&gt; VXRObjectManager.Instance.Initialized);
+            
+            _buttonInput = new VXRActionBinding&lt;bool&gt;(triggerActionName, ButtonAction);
+        }
+
+        private void OnEnable()
+        {
+            if (_buttonInput != null) _buttonInput.Bound = true;
+        }
+        private void OnDisable()
+        {
+            if (_buttonInput != null) _buttonInput.Bound = false;
+        }
+        private void OnDestroy()
+        {
+            if (_buttonInput != null) _buttonInput.Dispose();
+        }
+        
+        private void ButtonAction(bool value)
+        {
+            _interactor.selectInput.QueueManualState(value, 0); // Queue manual state
+        }
+    }
+}
+</code></pre>
 
 </article>
 
