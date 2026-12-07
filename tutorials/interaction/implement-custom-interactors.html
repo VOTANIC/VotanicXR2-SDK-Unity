@@ -91,8 +91,8 @@
 <hr>
 <h2 id="code-example-press-button-to-trigger-select-input-of-an-interactor">Code example: Press button to trigger select input of an interactor</h2>
 <p>This example demonstrates how to implement triggering select input of an interactor when you press a button. See <a href="https://docs.unity3d.com/Packages/com.unity.xr.interaction.toolkit@3.7/api/UnityEngine.XR.Interaction.Toolkit.Inputs.Readers.XRInputButtonReader.html"><code>XRInputButtonReader</code></a> for more.</p>
-<pre><code class="lang-csharp">using System.Collections;
-using System.Reflection;
+<pre><code class="lang-csharp">using System.Reflection;
+using System.Collections;
 using UnityEngine;
 using UnityEngine.XR.Interaction.Toolkit.Inputs.Readers;
 using UnityEngine.XR.Interaction.Toolkit.Interactors;
@@ -101,48 +101,53 @@ using Votanic.VXR2.Core;
 
 namespace Votanic.VXR2.Sample
 {
-    [RequireComponent(typeof(XRRayInteractor))]
-    public class SampleInteractor : MonoBehaviour
+    /// &lt;summary&gt;
+    /// This sample script demonstrates how to create a custom interactor that uses a custom input action to control the select state of the interactor.
+    /// The script binds the &quot;CustomTrigger&quot; action to the ButtonAction method, which queues the manual state of the interactor's select input based on the action's value.
+    /// &lt;/summary&gt;
+    [RequireComponent(typeof(XRBaseInputInteractor))]
+    public class CustomInteractor : MonoBehaviour
     {
         private readonly string triggerActionName = &quot;CustomTrigger&quot;;
 
-        private XRRayInteractor _interactor;
-        private VXRActionBinding&lt;bool&gt; _buttonInput;
-
+        private XRBaseInputInteractor _interactor;
         private void Awake()
         {
-            _interactor = GetComponent&lt;XRRayInteractor&gt;();
-            _interactor.selectInput.inputSourceMode = XRInputButtonReader.InputSourceMode.ManualValue; // Set input source mode to manual value
+            _interactor = GetComponent&lt;XRBaseInputInteractor&gt;();
+            _interactor.selectInput.inputSourceMode = XRInputButtonReader.InputSourceMode.ManualValue;
+
         }
+        private VXRActionBinding&lt;bool&gt; _buttonInput;
 
         IEnumerator Start()
         {
-            yield return new WaitUntil(() =&gt; VXRObjectManager.Instance.Initialized);
-            
+            yield return new WaitUntil(() =&gt; VXRObjectManager.Instance != null &amp;&amp; VXRObjectManager.Instance.Initialized);
             _buttonInput = new VXRActionBinding&lt;bool&gt;(triggerActionName, ButtonAction);
         }
 
         private void OnEnable()
         {
-            if (_buttonInput != null) _buttonInput.Bound = true;
+            _buttonInput.Bound = true;
         }
         private void OnDisable()
         {
-            if (_buttonInput != null) _buttonInput.Bound = false;
+            _buttonInput.Bound = false;
         }
         private void OnDestroy()
         {
-            if (_buttonInput != null) _buttonInput.Dispose();
+            _buttonInput.Dispose();
         }
-        
+
+        /// &lt;summary&gt;
+        /// Customize action delegate mappto the input.
+        /// &lt;/summary&gt;
         private void ButtonAction(bool value)
         {
-            _interactor.selectInput.QueueManualState(value, 0); // Queue manual state
+            _interactor.selectInput.QueueManualState(value, 0);
         }
     }
 }
 </code></pre>
-
 </article>
 
 

@@ -131,91 +131,108 @@
 </tbody>
 </table>
 <h2 id="code-example-register-an-interactor">Code example: Register an interactor</h2>
+<p>Before you begin to write the script, you must create an interactor either in project scene or as a prefab in project hierarchy. For this example, create a ray interactor, or you may create any base interactors from Unity XRI instead. In <strong>Hierarchy</strong> window, right click and select <code>XR &gt; Ray Interactor</code>.</p>
+<p><img src="../images/interaction/using-interactors/create-ray-interactor.png" alt=""></p>
+<p>The following script demonstrates how to implement registering interactors. Add this script as a component to a GameObject and assign the interactor created above to the component.</p>
 <pre><code class="lang-csharp">using System.Collections;
 using System.Linq;
+using System.Reflection;
 using UnityEngine;
 using UnityEngine.XR.Interaction.Toolkit.Interactors;
 using Votanic.VXR2.Core;
 using Votanic.VXR2.Core.Player;
 
-public class RegisterInteractor : MonoBehaviour
+namespace Votanic.VXR2.Sample
 {
-    [SerializeField] private XRBaseInteractor _sampleInteractor;
-
-    private VXRHandControllerHandler _controllerHandler;
-
-    IEnumerator Start()
+    /// &lt;summary&gt;
+    /// This sample script demonstrates how to register a custom interactor to the right controller's interactor handler.
+    /// The script registers the specified interactor on start and unregisters it on destroy.
+    /// &lt;/summary&gt;
+    public class RegisterInteractor : MonoBehaviour
     {
-        yield return new WaitUntil(() =&gt; VXRObjectManager.Instance.Initialized);
-        
-        _controllerHandler = VXRPlayer.Players.First().RightController.ControllerHandler;
-        _controllerHandler.RegisterActiveInteractor(_sampleInteractor, true); // Register the interactor
-    }
+        [SerializeField] private XRBaseInteractor _sampleInteractor;
 
-    void OnDestroy()
-    {
-        _controllerHandler.UnregisterActiveInteractor(_sampleInteractor); // Unregister the interactor
+        private VXRHandControllerHandler _controllerHandler;
+
+        IEnumerator Start()
+        {
+            yield return new WaitUntil(() =&gt; VXRObjectManager.Instance != null &amp;&amp; VXRObjectManager.Instance.Initialized);
+
+            _controllerHandler = VXRPlayer.Players.First().RightController.ControllerHandler;
+            _controllerHandler.RegisterActiveInteractor(_sampleInteractor, true); // Register the interactor
+        }
+
+        void OnDestroy()
+        {
+            _controllerHandler.UnregisterActiveInteractor(_sampleInteractor); // Unregister the interactor
+        }
     }
 }
-</code></pre>
-<h2 id="code-example-press-button-to-cycle-through-interactors">Code example: Press button to cycle through interactors</h2>
+</code></pre><h2 id="code-example-press-button-to-cycle-through-interactors">Code example: Press button to cycle through interactors</h2>
 <p>This example demonstrates how to implement cycling through a bunch of interactors when you press a button.</p>
 <pre><code class="lang-csharp">using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
+using System.Reflection;
 using UnityEngine;
 using UnityEngine.XR.Interaction.Toolkit.Interactors;
 using Votanic.VXR2.Core;
 using Votanic.VXR2.Core.Input;
 using Votanic.VXR2.Core.Player;
 
-public class InteractorControl : MonoBehaviour
+namespace Votanic.VXR2.Sample
 {
-    private readonly string triggerActionName = &quot;NextInteractor&quot;;
+    /// &lt;summary&gt;
+    /// This sample script demonstrates how to use the VXRActionBinding to bind an input action to a method that controls the active interactor on a controller.
+    /// The script binds the &quot;NextInteractor&quot; action to the MoveToNextInteractor method, which cycles through the interactors attached to the right controller and sets the next interactor as active.
+    /// &lt;/summary&gt;
+    public class InteractorControl : MonoBehaviour
+    {
+        private readonly string triggerActionName = &quot;NextInteractor&quot;;
 
-    private VXRActionBinding&lt;bool&gt; _buttonInput;
-    private List&lt;XRBaseInteractor&gt; _interactors;
-    private VXRHandControllerHandler _controllerHandler;
-    
-    IEnumerator Start()
-    {
-        yield return new WaitUntil(() =&gt; VXRObjectManager.Instance.Initialized);
+        private VXRActionBinding&lt;bool&gt; _buttonInput;
+        private List&lt;XRBaseInteractor&gt; _interactors;
+        private VXRHandControllerHandler _controllerHandler;
 
-        _buttonInput = new VXRActionBinding&lt;bool&gt;(triggerActionName, ButtonAction);
-        _controllerHandler = VXRPlayer.Players.First().RightController.ControllerHandler;
-        _interactors = _controllerHandler.GetInteractors().ToList(); // Get list of interactor attached to the controller
-    }
+        IEnumerator Start()
+        {
+            yield return new WaitUntil(() =&gt; VXRObjectManager.Instance != null &amp;&amp; VXRObjectManager.Instance.Initialized);
 
-    private void OnEnable()
-    {
-        if (_buttonInput != null) _buttonInput.Bound = true;
-    }
-    private void OnDisable()
-    {
-        if (_buttonInput != null) _buttonInput.Bound = false;
-    }
-    private void OnDestroy()
-    {
-        if (_buttonInput != null) _buttonInput.Dispose();
-    }
+            _buttonInput = new VXRActionBinding&lt;bool&gt;(triggerActionName, ButtonAction);
+            _controllerHandler = VXRPlayer.Players.First().RightController.ControllerHandler;
+            _interactors = _controllerHandler.GetInteractors().ToList(); // Get list of interactor attached to the controller
+        }
 
-    private void ButtonAction(bool value)
-    {
-        if (value) MoveToNextInteractor();
-    }
+        private void OnEnable()
+        {
+            if (_buttonInput != null) _buttonInput.Bound = true;
+        }
+        private void OnDisable()
+        {
+            if (_buttonInput != null) _buttonInput.Bound = false;
+        }
+        private void OnDestroy()
+        {
+            if (_buttonInput != null) _buttonInput.Dispose();
+        }
 
-    private int index = -1;
-    private void MoveToNextInteractor()
-    {
-        if (_interactors == null || _interactors.Count == 0) return;
-        index++;
-        index %= _interactors.Count;
-        _controllerHandler.ResetInteractors(); // Reset all interactors to inactive
-        _controllerHandler.SetInteractorActive(_interactors[index], true); // Set active interactor
+        private void ButtonAction(bool value)
+        {
+            if (value) MoveToNextInteractor();
+        }
+
+        private int index = -1;
+        private void MoveToNextInteractor()
+        {
+            if (_interactors == null || _interactors.Count == 0) return;
+            index++;
+            index %= _interactors.Count;
+            _controllerHandler.ResetInteractors(); // Reset all interactors to inactive
+            _controllerHandler.SetInteractorActive(_interactors[index], true); // Set active interactor
+        }
     }
 }
 </code></pre>
-
 </article>
 
 

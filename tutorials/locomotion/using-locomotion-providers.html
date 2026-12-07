@@ -127,51 +127,63 @@
 <pre><code class="lang-csharp">using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
+using System.Reflection;
 using UnityEngine;
 using UnityEngine.XR.Interaction.Toolkit.Locomotion;
 using Votanic.VXR2.Core;
 using Votanic.VXR2.Core.Player;
 using Votanic.VXR2.Core.Locomotion;
 
-public class SampleLocomotionController : MonoBehaviour
+namespace Votanic.VXR2.Sample
 {
-    private bool enableLocomotion = true;
-    private VXRLocomotionWrapper locomotionWrapper;
-    private List&lt;LocomotionProvider&gt; locomotionProviders;
-
-    IEnumerator Start()
+    /// &lt;summary&gt;
+    /// This sample script demonstrates how to use the VXRLocomotionWrapper to switch between different locomotion providers at runtime.
+    /// The script allows you to enable or disable a custom locomotion provider, replacing the default locomotion providers with the custom one when enabled, and restoring the default providers when disabled.
+    /// &lt;/summary&gt;
+    public class SampleLocomotionController : MonoBehaviour
     {
-        yield return new WaitUntil(() =&gt; VXRObjectManager.Instance.Initialized);
+        [SerializeField] private LocomotionProvider customLocomotionProvider;
 
-        // Access locomotion wrapper of current player
-        locomotionWrapper = VXRPlayer.Players.First().GetComponent&lt;VXRLocomotionWrapper&gt;();
+        private VXRLocomotionWrapper locomotionWrapper;
+        private List&lt;LocomotionProvider&gt; locomotionProviders;
 
-        // Get all locomotion providers from locomotion wrapper
-        locomotionProviders = locomotionWrapper.GetLocomotionProviders.ToList();
-    }
-
-    public void ToggleLocomotionProviders()
-    {
-        enableLocomotion = !enableLocomotion;
-        
-        if (enableLocomotion)
+        IEnumerator Start()
         {
-            foreach (LocomotionProvider provider in locomotionProviders)
-            {
-                locomotionWrapper.RegisterLocomotionProvider(provider);
-            }
+            yield return new WaitUntil(() =&gt; VXRObjectManager.Instance != null &amp;&amp; VXRObjectManager.Instance.Initialized);
+
+            // Access locomotion wrapper of current player
+            locomotionWrapper = VXRPlayer.Players.First().GetComponent&lt;VXRLocomotionWrapper&gt;();
+
+            // Get all locomotion providers from locomotion wrapper
+            locomotionProviders = locomotionWrapper.GetLocomotionProviders.ToList();
         }
-        else
+
+        public void UseCustomLocomotion(bool use)
         {
-            foreach (LocomotionProvider provider in locomotionProviders)
+            if (use)
             {
-                locomotionWrapper.UnregisterLocomotionProvider(provider);
+                // Unregister all default locomotion providers
+                foreach (LocomotionProvider provider in locomotionProviders)
+                {
+                    locomotionWrapper.UnregisterLocomotionProvider(provider);
+                }
+                // Register custom locomotion provider
+                locomotionWrapper.RegisterLocomotionProvider(customLocomotionProvider);
+            }
+            else
+            {
+                // Unregister custom locomotion provider
+                locomotionWrapper.UnregisterLocomotionProvider(customLocomotionProvider);
+                // Register all default locomotion providers   
+                foreach (LocomotionProvider provider in locomotionProviders)
+                {
+                    locomotionWrapper.RegisterLocomotionProvider(provider);
+                }
             }
         }
     }
 }
 </code></pre>
-
 </article>
 
 

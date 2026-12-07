@@ -90,19 +90,6 @@
 <p>In VotanicXR2 SDK, fader is a full-view color overlay on your XR project. The typical uses are for scene load and transitions. The component is located under <code>VXR SDK Manager &gt; World Fader</code>.</p>
 <p><img src="../images/fader/fader-overview/fader-sample.gif" alt=""></p>
 <hr>
-<!-- ## Setting up fader
-
-Perform the following set up steps if you need to use fader in your XR project:
-
-1. Locate `VXR SDK Manager` in the hierarchy.
-
-![](../images/fader/fader-overview/vxr-sdk-manager.png)
-
-2. Look for `WorldFader` within its component list in the inpsector. In the `Renderers` field, add the following renderers provided by the SDK into the renderer list:
-    - Standard_Renderer
-    - XRScreen_Renderer
-
-![](../images/fader/fader-overview/vxr-world-fader-renderers.png) -->
 <h2 id="using-fader">Using fader</h2>
 <h3 id="fader-control-api">Fader control API</h3>
 <p>The <code>WorldFader</code> class provides the following methods for controlling fader of the XR project.</p>
@@ -123,22 +110,65 @@ Perform the following set up steps if you need to use fader in your XR project:
 </table>
 <h3 id="code-example-fade-effect-on-start-scene">Code example: Fade effect on start scene</h3>
 <p>The following example demonstrates how to implement a fade effect on the start of your XR project.</p>
-<pre><code class="lang-csharp">using System.Collections;
-using UnityEngine;
-using Votanic.VXR2.Core.Fader;
+<pre><code class="lang-csharp">using UnityEngine;
 using Votanic.VXR2.Core;
+using Votanic.VXR2.Core.Input;
+using System.Collections;
+using System.Reflection;
 
-public class SampleFadeOnStart : MonoBehaviour
+namespace Votanic.VXR2.Sample
 {
-    IEnumerator Start()
+    /// &lt;summary&gt;
+    /// This sample script demonstrates how to use the VXRActionBinding to bind an input action to a method.
+    /// The script binds the &quot;Fire&quot; action to the OnFireAction method, which logs messages when the action is pressed or released.
+    /// &lt;/summary&gt;
+    public class SampleGunObject : MonoBehaviour
     {
-        yield return new WaitUntil(() =&gt; VXRObjectManager.Instance.Initialized);
-        WorldFader.Fade(Color.black, 1f, 0f);   // start black
-        WorldFader.Fade(Color.black, 0f, 2f);   // fade in
+        // Action name defined in the input action map editor
+        private readonly string fireActionName = &quot;Fire&quot;;
+        // Action binding
+        private VXRActionBinding&lt;bool&gt; _fireAction;
+
+        IEnumerator Start()
+        {
+            yield return new WaitUntil(() =&gt; VXRObjectManager.Instance != null &amp;&amp; VXRObjectManager.Instance.Initialized);
+
+            // Initialize an action binding
+            _fireAction = new VXRActionBinding&lt;bool&gt;(fireActionName, OnFireAction);
+        }
+
+        // Enable / disable / dispose the action binding to reduce cost from input manager
+        void OnEnable()
+        {
+            if (_fireAction != null) _fireAction.Bound = true;
+        }
+
+        void OnDisable()
+        {
+            if (_fireAction != null) _fireAction.Bound = false;
+        }
+
+        void OnDestroy()
+        {
+            if (_fireAction != null) _fireAction.Dispose();
+        }
+
+        // Implement method
+        private void OnFireAction(bool isPressed)
+        {
+            if (isPressed)
+            {
+                Debug.Log(&quot;Fire action: button pressed&quot;);
+            }
+            else
+            {
+                Debug.Log(&quot;Fire action: button released&quot;);
+            }
+        }
     }
+
 }
 </code></pre>
-
 </article>
 
 

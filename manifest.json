@@ -2215,6 +2215,16 @@
     },
     {
       "type": "Resource",
+      "source_relative_path": "tutorials/images/fader/fader-overview/SampleFadeOnStart.cs",
+      "output": {
+        "resource": {
+          "relative_path": "tutorials/images/fader/fader-overview/SampleFadeOnStart.cs"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
       "source_relative_path": "tutorials/images/fader/fader-overview/fader-sample.gif",
       "output": {
         "resource": {
@@ -2405,10 +2415,30 @@
     },
     {
       "type": "Resource",
+      "source_relative_path": "tutorials/images/input-system/link-action-to-method/SampleGunObject.cs",
+      "output": {
+        "resource": {
+          "relative_path": "tutorials/images/input-system/link-action-to-method/SampleGunObject.cs"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
       "source_relative_path": "tutorials/images/input-system/link-action-to-method/vxr-link-action-example.png",
       "output": {
         "resource": {
           "relative_path": "tutorials/images/input-system/link-action-to-method/vxr-link-action-example.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "tutorials/images/interaction/implement-custom-interactors/CustomInteractor.cs",
+      "output": {
+        "resource": {
+          "relative_path": "tutorials/images/interaction/implement-custom-interactors/CustomInteractor.cs"
         }
       },
       "version": ""
@@ -2525,6 +2555,26 @@
     },
     {
       "type": "Resource",
+      "source_relative_path": "tutorials/images/interaction/interactor-setting/set-hand-controller-setting.png",
+      "output": {
+        "resource": {
+          "relative_path": "tutorials/images/interaction/interactor-setting/set-hand-controller-setting.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "tutorials/images/interaction/interactor-setting/set-interactor-setting.png",
+      "output": {
+        "resource": {
+          "relative_path": "tutorials/images/interaction/interactor-setting/set-interactor-setting.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
       "source_relative_path": "tutorials/images/interaction/interactors/default-interactors.png",
       "output": {
         "resource": {
@@ -2565,6 +2615,46 @@
     },
     {
       "type": "Resource",
+      "source_relative_path": "tutorials/images/interaction/using-interactors/InteractorControl.cs",
+      "output": {
+        "resource": {
+          "relative_path": "tutorials/images/interaction/using-interactors/InteractorControl.cs"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "tutorials/images/interaction/using-interactors/RegisterInteractor.cs",
+      "output": {
+        "resource": {
+          "relative_path": "tutorials/images/interaction/using-interactors/RegisterInteractor.cs"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "tutorials/images/interaction/using-interactors/create-ray-interactor.png",
+      "output": {
+        "resource": {
+          "relative_path": "tutorials/images/interaction/using-interactors/create-ray-interactor.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "tutorials/images/interaction/using-interactors/register-interactor.png",
+      "output": {
+        "resource": {
+          "relative_path": "tutorials/images/interaction/using-interactors/register-interactor.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
       "source_relative_path": "tutorials/images/locomotion/default-locomotion-providers/default-locomotion-providers.png",
       "output": {
         "resource": {
@@ -2579,6 +2669,16 @@
       "output": {
         "resource": {
           "relative_path": "tutorials/images/locomotion/gravity-locomotion-special-behavior-when-flying/vxr-flying-gravity-on.gif"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "tutorials/images/locomotion/using-locomotion-providers/SampleLocomotionController.cs",
+      "output": {
+        "resource": {
+          "relative_path": "tutorials/images/locomotion/using-locomotion-providers/SampleLocomotionController.cs"
         }
       },
       "version": ""
@@ -3125,10 +3225,10 @@
     },
     {
       "type": "Conceptual",
-      "source_relative_path": "tutorials/samples/sample-scenes.md",
+      "source_relative_path": "tutorials/sample-scenes/sample-scenes-overview.md",
       "output": {
         ".html": {
-          "relative_path": "tutorials/samples/sample-scenes.html"
+          "relative_path": "tutorials/sample-scenes/sample-scenes-overview.html"
         }
       },
       "version": ""

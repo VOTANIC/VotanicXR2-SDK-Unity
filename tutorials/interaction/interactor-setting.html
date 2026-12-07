@@ -117,7 +117,7 @@
 <p><img src="../images/interaction/interactor-setting/interactor-setting.png" alt=""></p>
 <h2 id="create-custom-hand-controller-or-interactor-setting">Create custom hand controller or interactor setting</h2>
 <ol>
-<li>Right click on your <strong>Project</strong> window to open the context menu</li>
+<li>Right click on your <strong>Project</strong> window to open the context menu.</li>
 <li>Go to <code>Create &gt; Votanic XR 2</code>.</li>
 <li>Select either <code>VXRHandControllerSetting</code> or <code>VXRInteractorSetting</code> to create a custom hand controller or interactor setting.</li>
 </ol>
@@ -125,6 +125,25 @@
 <ol start="4">
 <li>Follow steps in <a href="#edit-hand-controller-properties">Edit hand controller properties</a> or <a href="#edit-interactor-properties">Edit interactor properties</a> to configure the hand controller or interactor setting.</li>
 </ol>
+<h2 id="example-create-a-hand-controller-with-a-wand-interactor">Example: Create a hand controller with a wand interactor</h2>
+<p>To create a hand controller that is attached with a simple wand interactor, follow these steps:</p>
+<ol>
+<li>In <strong>Project</strong> window, right click and go to <code>Create &gt; Votanic XR 2 &gt; VXRInteractorSetting</code> to create a new interactor setting.</li>
+<li>In the inpsector, assign a wand interactor prefab (provided by VXR2 SDK) to <strong>Interactor Prefab</strong> field then tick <strong>Enable On Start</strong>, <strong>Enable Base Input</strong> and <strong>Enable UI Input</strong>.</li>
+</ol>
+<p><img src="../images/interaction/interactor-setting/set-interactor-setting.png" alt=""></p>
+<ol start="3">
+<li>In <strong>Project</strong> window, right click and go to <code>Create &gt; Votanic XR 2 &gt; VXRHandControllerSetting</code> to create a new hand controller setting.</li>
+<li>In the inspector, add the interactor setting created in step 1 to <strong>Interactor Settings</strong> list.</li>
+</ol>
+<p><img src="../images/interaction/interactor-setting/set-hand-controller-setting.png" alt=""></p>
+<ol start="5">
+<li><p>Select <code>VXR SDK Manager &gt; VXR Object Manager</code> in the hierachy.</p>
+</li>
+<li><p>In the inspector, go to <code>VXR Object Manager</code> component, click either the <strong>Left Hand Controller Setting</strong> or <strong>Right Hand Controller Setting</strong> field and assign the <code>VXRHandControllerSetting</code> ScriptableObject created in step 3 to set the active hand controller setting.</p>
+</li>
+</ol>
+<p><img src="../images/interaction/interactor-setting/select-setting-in-vxr-object-manager.png" alt=""></p>
 
 </article>
 
