@@ -110,63 +110,27 @@
 </table>
 <h3 id="code-example-fade-effect-on-start-scene">Code example: Fade effect on start scene</h3>
 <p>The following example demonstrates how to implement a fade effect on the start of your XR project.</p>
-<pre><code class="lang-csharp">using UnityEngine;
-using Votanic.VXR2.Core;
-using Votanic.VXR2.Core.Input;
-using System.Collections;
+<pre><code class="lang-csharp">using System.Collections;
 using System.Reflection;
+using UnityEngine;
+using Votanic.VXR2.Core.Fader;
+using Votanic.VXR2.Core;
 
 namespace Votanic.VXR2.Sample
 {
     /// &lt;summary&gt;
-    /// This sample script demonstrates how to use the VXRActionBinding to bind an input action to a method.
-    /// The script binds the &quot;Fire&quot; action to the OnFireAction method, which logs messages when the action is pressed or released.
+    /// This sample script demonstrates how to use the WorldFader to fade in the scene on start.  
+    /// The scene starts with a black screen and then fades in over a duration of 2 seconds.
     /// &lt;/summary&gt;
-    public class SampleGunObject : MonoBehaviour
+    public class SampleFadeOnStart : MonoBehaviour
     {
-        // Action name defined in the input action map editor
-        private readonly string fireActionName = &quot;Fire&quot;;
-        // Action binding
-        private VXRActionBinding&lt;bool&gt; _fireAction;
-
         IEnumerator Start()
         {
             yield return new WaitUntil(() =&gt; VXRObjectManager.Instance != null &amp;&amp; VXRObjectManager.Instance.Initialized);
-
-            // Initialize an action binding
-            _fireAction = new VXRActionBinding&lt;bool&gt;(fireActionName, OnFireAction);
-        }
-
-        // Enable / disable / dispose the action binding to reduce cost from input manager
-        void OnEnable()
-        {
-            if (_fireAction != null) _fireAction.Bound = true;
-        }
-
-        void OnDisable()
-        {
-            if (_fireAction != null) _fireAction.Bound = false;
-        }
-
-        void OnDestroy()
-        {
-            if (_fireAction != null) _fireAction.Dispose();
-        }
-
-        // Implement method
-        private void OnFireAction(bool isPressed)
-        {
-            if (isPressed)
-            {
-                Debug.Log(&quot;Fire action: button pressed&quot;);
-            }
-            else
-            {
-                Debug.Log(&quot;Fire action: button released&quot;);
-            }
+            WorldFader.Fade(Color.black, 1f, 0f);   // start black
+            WorldFader.Fade(Color.black, 0f, 2f);   // fade in
         }
     }
-
 }
 </code></pre>
 </article>
