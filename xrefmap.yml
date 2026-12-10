@@ -63,19 +63,6 @@ references:
   isSpec: "True"
   fullName: Votanic.VXR2.Core.Entity.VXRBaseEntity.Entities
   nameWithType: VXRBaseEntity.Entities
-- uid: Votanic.VXR2.Core.Entity.VXRBaseEntity.EntityName
-  name: EntityName
-  href: api/Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_EntityName
-  commentId: P:Votanic.VXR2.Core.Entity.VXRBaseEntity.EntityName
-  fullName: Votanic.VXR2.Core.Entity.VXRBaseEntity.EntityName
-  nameWithType: VXRBaseEntity.EntityName
-- uid: Votanic.VXR2.Core.Entity.VXRBaseEntity.EntityName*
-  name: EntityName
-  href: api/Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_EntityName_
-  commentId: Overload:Votanic.VXR2.Core.Entity.VXRBaseEntity.EntityName
-  isSpec: "True"
-  fullName: Votanic.VXR2.Core.Entity.VXRBaseEntity.EntityName
-  nameWithType: VXRBaseEntity.EntityName
 - uid: Votanic.VXR2.Core.Entity.VXRBaseEntity.EntityType
   name: EntityType
   href: api/Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_EntityType
@@ -89,6 +76,19 @@ references:
   isSpec: "True"
   fullName: Votanic.VXR2.Core.Entity.VXRBaseEntity.EntityType
   nameWithType: VXRBaseEntity.EntityType
+- uid: Votanic.VXR2.Core.Entity.VXRBaseEntity.Entityname
+  name: Entityname
+  href: api/Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_Entityname
+  commentId: P:Votanic.VXR2.Core.Entity.VXRBaseEntity.Entityname
+  fullName: Votanic.VXR2.Core.Entity.VXRBaseEntity.Entityname
+  nameWithType: VXRBaseEntity.Entityname
+- uid: Votanic.VXR2.Core.Entity.VXRBaseEntity.Entityname*
+  name: Entityname
+  href: api/Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_Entityname_
+  commentId: Overload:Votanic.VXR2.Core.Entity.VXRBaseEntity.Entityname
+  isSpec: "True"
+  fullName: Votanic.VXR2.Core.Entity.VXRBaseEntity.Entityname
+  nameWithType: VXRBaseEntity.Entityname
 - uid: Votanic.VXR2.Core.Entity.VXRBaseEntity.GetActionName(System.String)
   name: GetActionName(string)
   href: api/Votanic.VXR2.Core.Entity.VXRBaseEntity.html#Votanic_VXR2_Core_Entity_VXRBaseEntity_GetActionName_System_String_
